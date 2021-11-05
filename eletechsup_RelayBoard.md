@@ -49,8 +49,7 @@ Nachricht Aufbau:
 <table>
 <thead>
   <tr>
-    <th colspan="2"> <pre><code>[2 Byte Wert]</code></pre> 
-    <br></th>
+    <th colspan="2"> <pre><code>[2 Byte Wert]</code></pre></th>
   </tr>
 </thead>
 <tbody>
