@@ -2,6 +2,9 @@
 
 Die `Setup Config Datei` is eine `.json` Datei welche die Ein- und Ausgänge in einen Setup (z.b.: IoT Tor , IoT Garden , ...) definiert.
 
+Die Datei muss nur ein mal pro neuem Setup erstellt werden und kann dann immer im gleichen zustand verteilt Werden.
+
+
 [Dies ist ein beispiel einer solchen Setup Config Datei.](https://github.com/MaxTrautwein/TAR-Weiterentwicklung-IoT-Tor/blob/master/Doc/Configs/Setup/DevSetup.json)
 
 _`.json` wurde als dateiformat gewält da dies für die verwendung mit javascript am geeignetsten ist sowie da `.json` sehr leicht verständlich ist._
@@ -22,16 +25,9 @@ Auf der Obersten Ebene befinden sich 3 Einträge:
 
 ## Definition Eingang / Ausgang
 
-<style>
-        .nc {color: #6600cc;}
-        .true {color: #009901;}
-        .false {color: #9A0000;}
-        .header {background-color: silver;font-weight:bold;}
-        .rowhelp {background-color: #f9f9f9;}
-</style>
 <table border="1">
       <tbody>
-        <tr class="header">
+        <tr style="font-weight:bold;">
           <td>Name</td>
           <td>Optional / Pflicht</td>
           <td>&nbsp;Beschribung</td>
