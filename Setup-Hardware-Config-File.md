@@ -27,7 +27,7 @@ Auf der Obersten Ebene befinden sich 3 Einträge:
 
 <table border="1">
       <tbody>
-        <tr style="font-weight:bold;">
+        <tr class="header">
           <td>Name</td>
           <td>Optional / Pflicht</td>
           <td>&nbsp;Beschribung</td>
@@ -39,27 +39,32 @@ Auf der Obersten Ebene befinden sich 3 Einträge:
           </td>
         </tr>
         <tr>
-          <td><span class="treeIcon open" role="presentation"></span><span class="treeLabel stringLabel"data-level="2">Description</span></td>
+          <td>Description</td>
           <td>Pflicht</td>
           <td>Nähere beschribung des Ein- / Ausgangs </td>
         </tr>
         <tr>
-          <td><span class="treeIcon open" role="presentation"></span><span class="treeLabel stringLabel"data-level="2">Topic</span></td>
+          <td>Topic</td>
           <td>Pflicht </td>
           <td>Topic auf welcher empfangen / gesendet werden soll<br>
           </td>
         </tr>
         <tr>
-          <td><span class="treeIcon open" role="presentation"></span><span class="treeLabel stringLabel"data-level="2">Interpreter</span></td>
+          <td>Interpreter</td>
           <td>Pflicht </td>
           <td>Interpreter welcher verwendet werden soll (Auswahl aus liste)<br>
           </td>
         </tr>
         <tr>
-          <td><span class="treeIcon theme-twisty" role="presentation"></span><span class="treeLabel objectLabel" data-level="2">payload</span></td>
-          <td>Abhängig vom&nbsp; <span class="treeIcon open" role="presentation"></span><span class="treeLabel stringLabel" data-level="2">Interpreter</span> </td>
+          <td>payload</td>
+          <td>Abhängig vom Interpreter</td>
           <td>Daten welche der Interpreter senden soll<br>
           </td>
+        </tr>
+        <tr>
+          <td>arg</td>
+          <td>Abhängig vom Interpreter</td>
+          <td>Übergibt parameter an den Interpreter</td>
         </tr>
       </tbody>
 </table>
@@ -69,11 +74,17 @@ Auf der Obersten Ebene befinden sich 3 Einträge:
 ### Eingänge
 
 - `PulseTrue`
+    <br>Sendet einen `True` Puls (`True` `False`) wenn eine beliebige Nachricht auf der `Topic` empfangen wird.
+    <br>Verwendungszweck ButtonTopic `1` (https://tasmota.github.io/docs/Buttons-and-Switches/#buttontopic)
 - `SwitchModeOnOFF`
+    <br>Sendet `True` und `False` je mach Schalterstellung.
+    <br>Die Schalternummer wird über `arg` festgelegt.
+    <br>Ebenfalls muss die korrekte `Topic` auf welcher gelauscht wird eingestellt sein.
+    <br>Verwendungszweck SwitchMode `1` & `2` (https://tasmota.github.io/docs/Buttons-and-Switches/#switchmode)
 
 ### Ausgänge
 
 - `DoubleOnTrue`
- <br>`payload` wird benötigt.
+    <br>Sendet das `payload` zwei mal auf der vorgegebenen `Topic` sofern `True` empfangen wird.
 - `SingleOnTrue`
- <br>`payload` wird benötigt.
+    <br>Sendet das `payload` ein mal auf der vorgegebenen `Topic` sofern `True` empfangen wird.
