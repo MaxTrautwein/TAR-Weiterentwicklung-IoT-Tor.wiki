@@ -62,6 +62,11 @@ Auf der Obersten Ebene befinden sich 3 Einträge:
           </td>
         </tr>
         <tr>
+          <td>payload_alt</td>
+          <td>Abhängig vom Interpreter</td>
+          <td>Alternatives payload</td>
+        </tr>
+        <tr>
           <td>arg</td>
           <td>Abhängig vom Interpreter</td>
           <td>Übergibt parameter an den Interpreter</td>
@@ -88,3 +93,6 @@ Auf der Obersten Ebene befinden sich 3 Einträge:
     <br>Sendet das `payload` zwei mal auf der vorgegebenen `Topic` sofern `True` empfangen wird.
 - `SingleOnTrue`
     <br>Sendet das `payload` ein mal auf der vorgegebenen `Topic` sofern `True` empfangen wird.
+- `TrueFalseMessage`
+    <br>Sendet das `payload` auf der vorgegebenen `Topic` wenn `True` empfangen wird.
+    <br>Wenn `False` empfangen wird, dann wir `payload_alt` auf der vorgegebenen `Topic` gesendet.
