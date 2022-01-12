@@ -50,6 +50,12 @@ Auf der Obersten Ebene befinden sich 3 Einträge:
           </td>
         </tr>
         <tr>
+          <td>Topic_alt</td>
+          <td>Abhängig vom Interpreter</td>
+          <td>Topic auf welcher alternativ empfangen / gesendet werden soll<br>
+          </td>
+        </tr>
+        <tr>
           <td>Interpreter</td>
           <td>Pflicht </td>
           <td>Interpreter welcher verwendet werden soll (Auswahl aus liste)<br>
@@ -95,4 +101,6 @@ Auf der Obersten Ebene befinden sich 3 Einträge:
     <br>Sendet das `payload` ein mal auf der vorgegebenen `Topic` sofern `True` empfangen wird.
 - `TrueFalseMessage`
     <br>Sendet das `payload` auf der vorgegebenen `Topic` wenn `True` empfangen wird.
+    _<br>Sollte `Topic_alt` defineirt sein, dann werden die daten der `payload_alt` auch darüber gesendet._
     <br>Wenn `False` empfangen wird, dann wir `payload_alt` auf der vorgegebenen `Topic` gesendet.
+    
