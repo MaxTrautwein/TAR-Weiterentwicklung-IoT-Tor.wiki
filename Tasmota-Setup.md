@@ -1,7 +1,13 @@
 # 1. Controller Flashen
+Sollten sie ein Offizielles build von Tasmota verwenden, so können sie den [Web Installer](https://tasmota.github.io/install/) verwenden.
+
+Für den Fall dass sie ein selbst kompiliertes build verwenden möchten, empfehle ich die Verwendung des `esptool`. 
+<br>Die offizielle Tasmota Anleitung hierzu finden sie [hir](https://tasmota.github.io/docs/ESP32/#flashing).
+
 
 # 2. Kommunikation herstellen & Funktion prüfen
-
+Nachdem sie Ihr gerät zum ersten mal programmiert haben oder vollständig zurückgesetzt haben müssen sie die Erstkonfiguration durchführen.
+Die Anleitung finden sie [hir](https://tasmota.github.io/docs/Getting-Started/#initial-configuration).
 
 
 # 2.1 Config Strings
@@ -18,15 +24,14 @@ Einen Überblick von öffentlich geteilten Konfigurationen finden sie [hir](http
 
 ## IoT Tor Norvi Controller
 
-### Norvi 1
-```
+### Norvi IIOT-AE01-R
+ _Diese konfiguration ist für ohne Display, RTC und SD_ Todo Add support for that.
 
 ```
-
-### Norvi 2
+{"NAME":"NORVI","GPIO":[1,8416,228,8448,1,1,1,1,225,226,224,227,1,1,160,164,0,165,166,167,0,1,230,231,0,0,0,0,1,229,162,163,1,0,0,161],"FLAG":0,"BASE":1}
 ```
 
-```
 
 # 2.2 Individuelle Konfiguration
 
+Bitte folgen sie den [Offiziellen Anweisungen von Tasmota](https://tasmota.github.io/docs/Configuration-Procedure-for-New-Devices/#step-1_2)
