@@ -49,7 +49,8 @@ Nachricht Aufbau:
 <table>
 <thead>
   <tr>
-    <th colspan="2"> <pre><code>[2 Byte Wert]</code></pre></th>
+    <th colspan="2"> <pre><code>[2 Byte Wert]</code></pre> 
+    <br></th>
   </tr>
 </thead>
 <tbody>
@@ -71,6 +72,11 @@ Nachricht Aufbau:
     5s  --> 0x06 0x05
     10s --> 0x06 0x0A</code></pre> </td>
   </tr>
+  <tr>
+    <td>Toggle</td>
+    <td>0x03 0x00</td>
+  </tr>
+  
 </tbody>
 </table>
 
