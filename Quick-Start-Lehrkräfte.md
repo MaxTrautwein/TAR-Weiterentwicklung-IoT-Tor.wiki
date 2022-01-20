@@ -12,6 +12,14 @@ Der Controller bietet mehrere Dienste an.
 - MQTT Brocker -> Für die Kommunikation mit den Lern-Objekt(en)
 - Node-Red -> Benutzer Oberfläche
 
+Zum Hosten des Controllers bieten sich ihnen mehrere Optionen:
+- [Direkt Installation auf Raspberry Pi](https://github.com/MaxTrautwein/TAR-Weiterentwicklung-IoT-Tor/wiki/Pi-Setup)
+- [Docker Container (auch auf Raspberry Pi möglich)](https://github.com/MaxTrautwein/TAR-Weiterentwicklung-IoT-Tor/wiki/Docker-Setup)
+- Direkt Installation auf anderen Linux Systemen **(nicht empfohlen)** Nutzen sie stattdessen Docker.
+
+Um das Lern-Objekt in die Node-Red Umgebung des Controllers einzubinden wird eine Konfigurationsdatei benötigt. 
+<br/>[Alle Informationen  zum erstellen dieser finden sie hir.](https://github.com/MaxTrautwein/TAR-Weiterentwicklung-IoT-Tor/wiki/Setup-Hardware-Config-File)
+
 ## Lern-Objekt
 Als Lern-Objekt können verschiedene elektronische Geräte verwendet werden.
 <br>Die **einzigste Bedingung** ist dass das gerät über MQTT Kommunizieren kann.
