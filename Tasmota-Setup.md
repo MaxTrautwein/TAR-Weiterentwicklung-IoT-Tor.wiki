@@ -16,6 +16,9 @@ Dazu muss ihnen ein Config String für ihre spezielle Hardware vorliegen.
 Einen Überblick von öffentlich geteilten Konfigurationen finden sie [hir](https://templates.blakadder.com/index.html). 
 <br>Sollten sie über keinen passenden verfügen, dann müssen sie sich einen [selbst erstellen](#22-individuelle-konfiguration). 
 
+Um die Configuration zu laden wechseln sie bitte auf die Konfigurationsseite von Tasmota. `Configuration`-->`Configure Other`
+
+Dort können sie die Konfiguration einfügen. Nach der Bestätigung über `Save` ist die gewählte Konfiguration nach einem Neustart verfügbar.
 
 ## Development Test Setup
 ```
