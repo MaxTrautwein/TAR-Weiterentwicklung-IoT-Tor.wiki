@@ -132,12 +132,13 @@ Die primäre Konfigurationsdatei von Mosquitto befindet sich standardmäßig unt
 <br/>Diese sollte jedoch bei ihrem Ursprung beibehalten werden.
 Platzieren Sie Ihre Configuration(en) unter `/etc/mosquitto/conf.d/<SOME_NAME>.conf`
 Ich habe in diesen Fall `/etc/mosquitto/conf.d/00_IoT_TorModell.conf` gewählt.
-Diese Datei enthält folgenden Inhalt:
+<br>Diese Datei enthält folgenden [Inhalt](https://raw.githubusercontent.com/MaxTrautwein/TAR-Weiterentwicklung-IoT-Tor/master/Doc/Configs/mosquitto_dev.conf):
 ```
 #Port Auswahl
-listener 1883
+listener 1883 0.0.0.0
 #Passwort Datei
-password_file /etc/mosquitto/pwfile
+#password_file /etc/mosquitto/pwfile
+allow_anonymous true
 ```
  
 Nun müssen Sie einen Benutzer konfigurieren. Dies ist mit folgendem Befehl möglich.
