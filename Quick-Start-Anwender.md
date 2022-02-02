@@ -4,7 +4,7 @@ Im weiteren gehe ich davon aus dass ihnen die oberen grundlegenden funktionsweis
 
 # Mehr als nur ein eingangs Port
 
-_img_
+[[/images/MultiInputSample.png|beispiels bild]]
 
 Die grundlegende Erweiterung dieses Projekts ist die unterstüczung von mehr als nur einem Eingangs Ports in Node-Red.
 Diese Erweiterung öffnet die Tür zur intuitiven Implementirung von grundlegenden Logik bausteinen.
