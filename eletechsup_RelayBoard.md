@@ -1,7 +1,6 @@
 # eletechsup N4D8B08 - 8I50 Multifunction RS485 Relay Board
 
-TODO Add Picture
-
+[[/images/eletechsup_N4D8B08.jpg|eletechsup N4D8B08]]
 Zu diesem Relay Board welches in China Produziert wird gibt es leider keine offizielle Dokumentation.
 
 ## Allgemeines
