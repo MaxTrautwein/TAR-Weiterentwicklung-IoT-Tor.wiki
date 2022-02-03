@@ -28,11 +28,55 @@ Beispiel:
       </tbody>
     </table>
 
-Die oben gezeigte beispiels Nachricht sagt aus dass `Schalter1` Geschlossen wurde.
-Zur verarbeitung mit logischen verknüpfungen muss diese Nachricht in `True` / `False` wertichkeiten übersetzt werden.
+Die oben gezeigte Beispiels Nachricht sagt aus dass `Schalter1` Geschlossen wurde.
+Zur Verarbeitung mit logischen Verknüpfungen muss diese Nachricht in `True` / `False` Wertigkeiten übersetzt werden.
 
-Dazu können die IO Nodes verwendet werden
+Dazu können die IO Nodes verwendet werden:
+
 [[/images/IOnodesOverview.png|Eingans Ausgangsnode]]
 
-Die funktion dieser Nodes barird auf einer hardware Config datei.
-Diese sollte ihnen zur verfügung gestellt werden. _(Alternative erfaren sie [hir](https://github.com/MaxTrautwein/TAR-Weiterentwicklung-IoT-Tor/wiki/Setup-Hardware-Config-File) wie sie einen solche Datei erstellen können)_
+Die Funktion dieser Nodes basiert auf einer hardware Config Datei.
+Diese sollte ihnen zur Verfügung gestellt werden. 
+<br/> Bsp.: [DevSetup.json](https://github.com/MaxTrautwein/TAR-Weiterentwicklung-IoT-Tor/blob/master/Doc/Configs/Setup/DevSetup.json)
+
+_(Alternative erfahren sie [hir](https://github.com/MaxTrautwein/TAR-Weiterentwicklung-IoT-Tor/wiki/Setup-Hardware-Config-File) wie sie einen solche Datei erstellen können)_
+
+## Einfügen der Configuration node
+Beim Erstmaligem einfügen von einer IO Node muss eine `hardware-config` erstellt werden.
+Dazu wird das oben beschriebene `.json` Dokument benötigt.
+
+<details>
+<summary>
+Schritt für Schritt Anleitung hir
+</summary>
+
+Öffnen sie das Konfigurations Fenster der Input oder Output node
+
+[[/images/addConfigPrompt.png|Konfig Fenster Eingansnode]]
+
+Und klicken sie auf den Stift um eine neu hinzuzufügen.
+
+[[/images/editConfigNode.png|Konfig Fenster hardware-config node]]
+
+in das Feld `Config` fügen sie dann den Inhalt der Datei `*.json` ein.
+Durch den Click auf hinzufügen ist der Prozess abgeschlossen.
+
+Für alle weiteren fälle können sie nun die Datei aus dem dropdown Menü auswählen.
+</details>
+
+## Input Node
+
+Input Nodes Setzen Nachrichten welche über MQTT versendet werden in `True`/`False` zustände um.
+
+Der Eingang sollte mit einer `mqtt in` node verbunden werden.
+Dabei soll die node alle Topics empfangen. Um das zu erreichen kann `#` als topic eingetragen werden.
+
+_[Details zu Wildecards können sie in der Spezifikation nachlesen.](https://docs.oasis-open.org/mqtt/mqtt/v5.0/os/mqtt-v5.0-os.html#_Toc3901242)_
+
+
+## Output Node
+
+Output nodes ermöglichen die Umsetzung von `True`/`False`Wertigkeiten auf MQTT Nachrichten.
+
+Hir sollte der Ausgang mit einer `mqtt out` node verbunden sein.
+
