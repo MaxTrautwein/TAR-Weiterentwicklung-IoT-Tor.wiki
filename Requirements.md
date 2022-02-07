@@ -19,13 +19,13 @@ REQ_O_11 | Optional |L |  | Verbesserungen an der HW des Tores (primärer Kandid
 REQ_P_1  | Pflicht |  |  | Dokumentation sollte es einem ermöglichen das Projekt problemlos nachzubauen. | Doc | 
 REQ_P_2  | Pflicht |  |  | Die Dokumentation für die Schüler zum Bearbeiten von Aufgaben auf den verschiedenen Ebenen |Doc |
 REQ_P_3  | Pflicht |  |  | Weiter oder Eigenentwicklung von ESP32 Software, sollte diese nicht ausreichend  konfigurierbar sein | - | 
-REQ_P_4  | Pflicht |  |  | Aufgaben für die Schüler analog zu den für eine SPS zur Steuerung des Tors. | Doc | 
+~REQ_P_4~  | ~Pflicht~ |  |  | ~Aufgaben für die Schüler analog zu den für eine SPS zur Steuerung des Tors.~ | ~Doc~ | [#13](https://github.com/MaxTrautwein/TAR-Weiterentwicklung-IoT-Tor/issues/13)
 REQ_P_5  | Pflicht |  |  | Erster Schritte für Schüler zum Zurechtfinden mit MQTT und Node Red | Doc | 
 REQ_P_6  | Pflicht |  |  | "Das System soll ohne Cloud Zugriff auch vollkommen offline funktionsfähig sein. (Lan / WLAn Wir bereitgestellt)" | - | 
 REQ_P_7  | Pflicht |  |  | "Für die Schüler sollte es leicht möglich sein auf allen Ebenen (ESP32 , PI , & co) nachzuvollziehen, weshalb einzelner Komponenten so implementiert wurden." | Doc | 
 REQ_P_8  | Pflicht |  |  | Zur Sicherung und Versionierung des Codes soll Git Verwendet werden. | - | 
-REQ_P_9  | Pflicht |  |  | Musterlösung in Node Red für Lehrpersonal (mit Erklärung) | Doc | 
+~REQ_P_9~  | ~Pflicht~ |  |  | ~Musterlösung in Node Red für Lehrpersonal (mit Erklärung)~ | ~Doc~ | [#13](https://github.com/MaxTrautwein/TAR-Weiterentwicklung-IoT-Tor/issues/13)
 REQ_P_10 | Pflicht |  |  | Vorlage in Node Red für Lehrpersonal (mit Erklärung) | Doc | 
-REQ_P_11 | Pflicht |  |  | Musterlösung auch für Schüler. | Doc | 
+~REQ_P_11~ | ~Pflicht~ |  |  | ~Musterlösung auch für Schüler.~ | ~Doc~ | [#13](https://github.com/MaxTrautwein/TAR-Weiterentwicklung-IoT-Tor/issues/13)
 REQ_P_12 | Pflicht |  |  | RS 485 Integration: Senden von Daten über Node Red interface & empfangen dieser. | Code | 
 REQ_P_13 | Pflicht |  |  | Hinzufügen von Funktionsblöcken analog zu Logosoft | Code | 
