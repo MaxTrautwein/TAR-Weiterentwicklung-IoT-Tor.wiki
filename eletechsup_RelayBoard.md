@@ -1,13 +1,12 @@
 # eletechsup N4D8B08 - 8I50 Multifunction RS485 Relay Board
 
 [[/images/eletechsup_N4D8B08.jpg|eletechsup N4D8B08]]
-Zu diesem Relay Board welches in China Produziert wird gibt es leider keine offizielle Dokumentation.
 
 ## Allgemeines
 Für die Kommunikation mit dem Modul wird Modbus-RTU Verwendet.
 
-Für informationen über die einzelnen Befehle empfehle ich https://www.simplymodbus.ca/FAQ.htm.
-Diese seite enthält detaillierte informationen über die einzelnen befehle.
+Für Informationen über die einzelnen Befehle empfehle ich https://www.simplymodbus.ca/FAQ.htm.
+Diese Seite enthält detaillierte Informationen über die einzelnen befehle.
 
 ### Konfiguration
 <table>
@@ -31,6 +30,72 @@ Diese seite enthält detaillierte informationen über die einzelnen befehle.
 
 Für die Aufgeführten Befehle wir angenommen dass das Modul die Adresse `0x01` besitzt.
 
+## Register
+<table>
+      <tbody>
+        <tr>
+          <td>Register address</td>
+          <td>Register contents</td>
+          <td>Number of bytes</td>
+          <td>Register value</td>
+        </tr>
+        <tr>
+          <td>0x0001 - 0x0008<br>
+          </td>
+          <td>Output port<br>
+            status<br>
+          </td>
+          <td>2<br>
+          </td>
+          <td>0x0000 Relay Close<br>
+            0x0001 Relay Open<br>
+          </td>
+        </tr>
+        <tr>
+          <td>0x0081 - 0x0088<br>
+          </td>
+          <td>Input port<br>
+            status<br>
+          </td>
+          <td>2<br>
+          </td>
+          <td>0X0000 Input Off<br>
+            0X0001 Input On<br>
+          </td>
+        </tr>
+        <tr>
+          <td>0x00FD<br>
+          </td>
+          <td>I/O Linking <br>
+          </td>
+          <td>2<br>
+          </td>
+          <td>0x0000 Unrelated<br>
+            0x0001 Self-locking relationship (default)<br>
+            0x0002 Interlocking relationship<br>
+            0x0003 Momentary relationship<br>
+            Other values are the same as 0<br>
+          </td>
+        </tr>
+        <tr>
+          <td>0x00FE<br>
+          </td>
+          <td>Baud rate<br>
+          </td>
+          <td>2<br>
+          </td>
+          <td>0:1200<br>
+            1:2400 <br>
+            2:4800<br>
+            3:9600（default）<br>
+            4:19200<br>
+            5: Factory reset<br>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+
+
 ## Bekannte Befehle für das Modbus Modul
 
 Die hier gelisteten befehle sind ohne CRC. Sollten sie diese manuell über ein Terminal Programm senden wollen, so müssen sie noch den 16 bit CRC Manuell Berechnen.
@@ -44,45 +109,80 @@ Nachricht Aufbau:
 `[1 Byte Adresse]` Die adresse des Moduls --> `0x01`
 <br/>`[1 Byte Funktion]` die Funktion --> `0x06`
 <br/>`[2 Byte Register]` Auswahl des Relais `0x00 0x01` bis `0x00 0x08` für Relais 1 bis Relais 8 
+<br/><br/>
 
+### `[2 Byte Wert]`
 <table>
-<thead>
-  <tr>
-    <th colspan="2"> <pre><code>[2 Byte Wert]</code></pre> 
-    <br></th>
-  </tr>
-</thead>
-<tbody>
-  <tr>
-    <td>Aus Schalten</td>
-    <td>0x02 0x00</td>
-  </tr>
-  <tr>
-    <td>Aus Schalten</td>
-    <td>0x02 0x00</td>
-  </tr>
-  <tr>
-    <td>Puls für 1 sekunde</td>
-    <td>0x05 0x00</td>
-  </tr>
-  <tr>
-    <td>Puls für n sekunden</td>
-    <td><pre><code>0x06 [1 Byte Sekunden als hex]
+      <tbody>
+        <tr>
+          <td>Name</td>
+          <td>Bytes</td>
+          <td>Bemerkung</td>
+        </tr>
+        <tr>
+          <td>An Schalten</td>
+          <td>0x01 0x00</td>
+          <td>Relais bestromen</td>
+        </tr>
+        <tr>
+          <td>Aus Schalten</td>
+          <td>0x02 0x00</td>
+          <td>Relais Spannungsfrei</td>
+        </tr>
+        <tr>
+          <td>Toggle</td>
+          <td>0x03 0x00</td>
+          <td>Toggle</td>
+        </tr>
+        <tr>
+          <td>Latch</td>
+          <td>0x04 0x00</td>
+          <td>Nur dieses Relais</td>
+        </tr>
+        <tr>
+          <td>Momentary</td>
+          <td>0x05 0x00</td>
+          <td>Puls für ~1 sekunde</td>
+        </tr>
+        <tr>
+          <td>Puls für n sekunden</td>
+          <td>
+            <pre><code>0x06 [1 Byte Sekunden als hex]
     5s  --> 0x06 0x05
-    10s --> 0x06 0x0A</code></pre> </td>
-  </tr>
-  <tr>
-    <td>Toggle</td>
-    <td>0x03 0x00</td>
-  </tr>
-  
-</tbody>
+    10s --> 0x06 0x0A</code></pre>
+          </td>
+          <td><br>
+          </td>
+        </tr>
+      </tbody>
+</table>
+
+### Spezielles
+<table>
+      <tbody>
+        <tr>
+          <td>Name</td>
+          <td>Register</td>
+          <td>Bytes</td>
+          <td>Bemerkung</td>
+        </tr>
+        <tr>
+          <td>Alle An</td>
+          <td>0x00 0x00</td>
+          <td>0x07 0x00</td>
+          <td>Alle Relais bestromen</td>
+        </tr>
+        <tr>
+          <td>Alle Aus</td>
+          <td>0x00 0x00</td>
+          <td>0x08 0x00</td>
+          <td>Alle Relais Spannungsfrei</td>
+        </tr>
+      </tbody>
 </table>
 
 
-
-
-Beispiele:
+### Beispiele:
 ```
 Relais 1 Ein:
 0x01 0x06 0x00 0x01 0x01 0x00
@@ -109,7 +209,7 @@ Nachricht Aufbau:
 `[1 Byte Adresse]` Die adresse des Moduls --> `0x01`
 <br/>`[1 Byte Funktion]` die Funktion --> `0x03`
 <br/>`[2 Byte Register Start]` Das erste Register welches ausgelesen werden soll
-<br/>`[2 Byte Register anzahl]` Die anzahl der zu lesenden register **(es wird nur `0x00 0x001` unterstützt. d.h.: nur ein Register)**
+<br/>`[2 Byte Register anzahl]` Die anzahl der zu lesenden register
 
 
 Aufbau der Antwort:
