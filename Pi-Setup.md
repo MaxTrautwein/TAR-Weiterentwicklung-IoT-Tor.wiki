@@ -137,10 +137,10 @@ Ich habe in diesen Fall `/etc/mosquitto/conf.d/00_IoT_TorModell.conf` gewählt.
 #Port Auswahl
 listener 1883 0.0.0.0
 #Passwort Datei
-#password_file /etc/mosquitto/pwfile
-allow_anonymous true
+password_file /etc/mosquitto/pwfile
 ```
- 
+**Achtung:** _bei einem zu kurzem Passwort schlägt die Verbindung für Tasmota & Node-Red fehl._
+
 Nun müssen Sie einen Benutzer konfigurieren. Dies ist mit folgendem Befehl möglich.
 ```
 sudo mosquitto_passwd -c /etc/mosquitto/pwfile <UserName>

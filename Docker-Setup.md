@@ -37,7 +37,18 @@ _Der run Befehl unterstützt auch noch weitere Parameter. Erwähnenswert ist hie
 Das Webinterface von Node-Red ist unter  [localhost:1880](localhost:1880) verfügbar.
 <br/>Um direkten Zugriff auf die Daten in dem Container zu erhalten, empfehle ich das [Docker](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-docker) sowie das [Remote Containers](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-containers) Addon für Visual Studio Code.
 
-Um Weitereintwicklungen zu sichern, empfiehlt es sich, diese direkt mit git zu commiten und auf ein remote repository zu laden.
+Um Weiterentwicklungen zu sichern, empfiehlt es sich, diese direkt mit git zu commiten und auf ein remote repository zu laden.
+
+## Logins
+Es werden zwei Mosquitto User automatisch erstellt:
+```
+//Für Node-Red
+user: nodered pw: nodered_pw
+//Für Tasmota
+user: tasmota pw: tasmota_pw
+```
+
+Für eine erfolgreiche Verbindung müssen diese bei Node-Red sowie Tasmota konfiguriert werden.
 
 ## Problembehandlung
 
