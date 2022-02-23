@@ -235,6 +235,8 @@ sudo apt-get install chrony
 Damit `chrony` als NTP Server agiert müssen in der Konfiguration die entsprechenden Netze freigegeben werden.
 Dazu muss die Netzadresse in folgender Form in der Konfiguration angehängt werden `allow IP/Mask`
 
+Alternativ kann auch `allow all` verwendet werden um generell alle anfragen zu erlauben.
+
 **Beispiel**
 ```
 allow 192.168.0.0/16
