@@ -38,3 +38,21 @@ Dort können sie die Konfiguration einfügen. Nach der Bestätigung über `Save`
 # 2.2 Individuelle Konfiguration
 
 Bitte folgen sie den [Offiziellen Anweisungen von Tasmota](https://tasmota.github.io/docs/Configuration-Procedure-for-New-Devices/#step-1_2)
+
+# 2.3 NTP Server Konfiguration
+Damit Tasomota ordnungsgemäß funktioniert muss der NTP Server konfiguriert werden.
+
+Sollte sich ihr Setup in einer Umgebung befinden in der Internetzugang gewährleistet ist so können sie diesen Schritt überspringen.
+
+Wechseln sie auf die Tasmota Console `Hauptmenü` --> `Consoles` --> `Console`
+
+Mit `Time 0` werden NTP Anfragen aktiviert.
+
+Num muss die IP des NTP Servers mit den folgenden Befehlen festgelegt werden.
+```
+NtpServer1 <IP>
+NtpServer2 <IP>
+NtpServer3 <IP>
+```
+
+_Die Installation des NTP Servers ist im [Docker Setup](https://github.com/MaxTrautwein/TAR-Weiterentwicklung-IoT-Tor/wiki/Docker-Setup) eingebaut und im [Pi Setup](https://github.com/MaxTrautwein/TAR-Weiterentwicklung-IoT-Tor/wiki/Pi-Setup#26-ntp-server-setup) Beschrieben._

@@ -242,14 +242,3 @@ Alternativ kann auch `allow all` verwendet werden um generell alle anfragen zu e
 allow 192.168.0.0/16
 ```
 _In diesem Falle werden alle IP's im Bereich von `192.168.0.0` bis `192.168.255.255`_ berechtigt den Server anzufragen.
-
-**Tasmota mit dem NTP Server verbinden**
-
-Nun müssen sie Tasmota Konfigurieren diesen Server zu nutzen.
-Dazu können sie die Folgenden Befehle verwenden:
-```
-Time 0
-NtpServer1 <IP>
-NtpServer2 <IP>
-NtpServer3 <IP>
-```

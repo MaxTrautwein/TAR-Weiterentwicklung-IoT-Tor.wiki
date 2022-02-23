@@ -25,11 +25,13 @@ Anschließend können Sie den Container nach dessen Spezifikation konstruieren.
 Öffnen Sie hierzu eine Kommandozeile in dem Ordner, indem sich das `dokerfile` befindet.
 Mit `docker build -t nodereddev .` wird der Container konstruiert. 
 
-Um den konstruierten Container zu starten führen Sie folgenden Befehl aus: `docker run -p 1880:1880 -p 1883:1883 nodereddev`
+Um den konstruierten Container zu starten führen Sie folgenden Befehl aus: `docker run -p 1880:1880 -p 1883:1883 -p 123:123/udp --cap-add SYS_TIME nodereddev`
  
 Der Parameter `-p` bindet den Containerinternenport 1880 auf den lokalen Port 1880.
 Dies ermöglicht im folgenden den Zugriff auf das Node Red interface unter [localhost:1880](http://localhost:1880).
 Der zweite Aufruf gibt den Port für den Broker frei.
+
+Der Parameter `--cap-add` erlaubt dem Container zusätzliche rechte welche für den NTP Server benötigt werden.
 
 _Der run Befehl unterstützt auch noch weitere Parameter. Erwähnenswert ist hier der Parameter `-v`, dieser erlaubt es einen lokalen Pfad für den Container freizugeben. Unglücklicherwiese ist dies mit einer Funktionalität, welche in diesem Setup benötigt wird inkompatible, weshalb es hier nicht verwendet wird._
 
