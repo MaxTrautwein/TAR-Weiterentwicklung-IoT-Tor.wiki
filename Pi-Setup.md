@@ -218,4 +218,36 @@ sudo chmod 0777 NodeRed/
 Restart samba
 /etc/init.d/smbd restart
 ```
- 
+
+### 2.6 NTP Server Setup
+Damit Tasmota ordnungsgemäß arbeiten kann benötigt es einen Zeit Server.
+Zum austauch der zeitinformationen wird das NTP (Network Time Protocol) verwendet.
+
+**NTP Server Installieren**
+```
+sudo apt-get install chrony
+```
+
+**NTP Server konfigurieren**
+<br/>In das Konfigurationsverzeichnis wechseln mit: `cd /etc/chrony/`
+<br/> Die Configuration Öffnen: `sudo nano chrony.conf`
+
+Damit `chrony` als NTP Server agiert müssen in der Konfiguration die entsprechenden Netze freigegeben werden.
+Dazu muss die Netzadresse in folgender Form in der Konfiguration angehängt werden `allow IP/Mask`
+
+**Beispiel**
+```
+allow 192.168.0.0/16
+```
+_In diesem Falle werden alle IP's im Bereich von `192.168.0.0` bis `192.168.255.255`_ berechtigt den Server anzufragen.
+
+**Tasmota mit dem NTP Server verbinden**
+
+Nun müssen sie Tasmota Konfigurieren diesen Server zu nutzen.
+Dazu können sie die Folgenden Befehle verwenden:
+```
+Time 0
+NtpServer1 <IP>
+NtpServer2 <IP>
+NtpServer3 <IP>
+```
