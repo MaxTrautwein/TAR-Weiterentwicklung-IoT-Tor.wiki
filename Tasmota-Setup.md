@@ -1,6 +1,21 @@
 # 1. Controller Flashen
 Sollten sie ein Offizielles build von Tasmota verwenden, so können sie den [Web Installer](https://tasmota.github.io/install/) verwenden.
 
+## 1.2 Tasmota selbst Kompilieren (ESP32) 
+Für den ESP32 habe ich den offiziellen Docker Container etwas angepasst.
+Dies beschleunigt den Prozess.
+
+Sie finden das Repository hir: https://github.com/MaxTrautwein/docker-tasmota
+
+Mit `docker build -t docker-tasmota .` können sie den Container erstellen.
+
+Zum Kompilieren verwenden sie dann:
+```
+docker run -ti --rm -v <PATH/TO/GIT/REPO>:/tasmota docker-tasmota -e tasmota32
+```
+
+## 1.3 Eigens Build Flashen
+
 Für den Fall dass sie ein selbst kompiliertes build verwenden möchten, empfehle ich die Verwendung des `esptool`. 
 <br>Die offizielle Tasmota Anleitung hierzu finden sie [hir](https://tasmota.github.io/docs/ESP32/#flashing).
 
