@@ -1,13 +1,13 @@
 # Generell
 
-Die `Setup Config Datei` is eine `.json` Datei welche die Ein- und Ausgänge in einen Setup (z.b.: IoT Tor , IoT Garden , ...) definiert.
+Die `Setup Config Datei` ist eine `.json` Datei welche die Ein- und Ausgänge in einen Setup (z.b.: IoT Tor , IoT Garden , ...) definiert.
 
 Die Datei muss nur ein mal pro neuem Setup erstellt werden und kann dann immer im gleichen zustand verteilt Werden.
 
 
 [Dies ist ein beispiel einer solchen Setup Config Datei.](https://github.com/MaxTrautwein/TAR-Weiterentwicklung-IoT-Tor/blob/master/Doc/Configs/Setup/DevSetup.json)
 
-_`.json` wurde als dateiformat gewält da dies für die verwendung mit javascript am geeignetsten ist sowie da `.json` sehr leicht verständlich ist._
+_`.json` wurde als dateiformat gewählt da dies für die verwendung mit javascript am geeignetsten ist sowie da `.json` sehr leicht verständlich ist._
 
 # Verwendungszwecke
 
@@ -30,7 +30,7 @@ Auf der Obersten Ebene befinden sich 3 Einträge:
         <tr class="header">
           <td>Name</td>
           <td>Optional / Pflicht</td>
-          <td>&nbsp;Beschribung</td>
+          <td>&nbsp;Beschreibung</td>
         </tr>
         <tr>
           <td>Name</td>
@@ -41,7 +41,7 @@ Auf der Obersten Ebene befinden sich 3 Einträge:
         <tr>
           <td>Description</td>
           <td>Pflicht</td>
-          <td>Nähere beschribung des Ein- / Ausgangs </td>
+          <td>Nähere beschreibung des Ein- / Ausgangs </td>
         </tr>
         <tr>
           <td>Topic</td>
@@ -88,7 +88,7 @@ Auf der Obersten Ebene befinden sich 3 Einträge:
     <br>Sendet einen `True` Puls (`True` `False`) wenn eine beliebige Nachricht auf der `Topic` empfangen wird.
     <br>Verwendungszweck ButtonTopic `1` (https://tasmota.github.io/docs/Buttons-and-Switches/#buttontopic)
 - `SwitchModeOnOFF`
-    <br>Sendet `True` und `False` je mach Schalterstellung.
+    <br>Sendet `True` und `False` je nach Schalterstellung.
     <br>Die Schalternummer wird über `arg` festgelegt.
     <br>Ebenfalls muss die korrekte `Topic` auf welcher gelauscht wird eingestellt sein.
     <br>Verwendungszweck SwitchMode `1` & `2` (https://tasmota.github.io/docs/Buttons-and-Switches/#switchmode)
@@ -101,8 +101,8 @@ Auf der Obersten Ebene befinden sich 3 Einträge:
     <br>Sendet das `payload` ein mal auf der vorgegebenen `Topic` sofern `True` empfangen wird.
 - `TrueFalseMessage`
     <br>Sendet das `payload` auf der vorgegebenen `Topic` wenn `True` empfangen wird.
-    _<br>Sollte `Topic_alt` defineirt sein, dann werden die daten der `payload_alt` auch darüber gesendet._
+    _<br>Sollte `Topic_alt` definiert sein, dann werden die daten der `payload_alt` auch darüber gesendet._
     <br>Wenn `False` empfangen wird, dann wir `payload_alt` auf der vorgegebenen `Topic` gesendet.
 
 ### Keiner der Interpreter passt ?
-Sollte keiner der hir beschriebenen Interpreter für ihre Anwendung passend sein so können [sie hir eine anfrage für einen zusätzlichen Interpreter  stellen.](https://github.com/MaxTrautwein/TAR-Weiterentwicklung-IoT-Tor/issues/new/choose)
+Sollte keiner der hier beschriebenen Interpreter für ihre Anwendung passend sein so können [sie hier eine anfrage für einen zusätzlichen Interpreter  stellen.](https://github.com/MaxTrautwein/TAR-Weiterentwicklung-IoT-Tor/issues/new/choose)

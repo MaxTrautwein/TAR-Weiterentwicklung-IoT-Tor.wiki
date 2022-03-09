@@ -1,18 +1,18 @@
 Für die grundlegende Bedinung empfele ich die Offizelle [Youtube playlsit von Node-Red](https://www.youtube.com/watch?v=veiNb6Y0ERg&list=PLyNBB9VCLmo1hyO-4fIZ08gqFcXBkHy-6&index=2). _(das wichtigste findet sich in Video 2 - 9)_
 
-Im weiteren gehe ich davon aus dass ihnen die oberen grundlegenden funktionsweisen breits bekannt sind.
+Im weiteren gehe ich davon aus dass ihnen die oberen grundlegenden funktionsweisen bereits bekannt sind.
 
 # Mehr als nur ein eingangs Port
 
-[[/images/MultiInputSample.png|beispiels bild]]
+[[/images/MultiInputSample.png|beispielbild]]
 
-Die grundlegende Erweiterung dieses Projekts ist die unterstüczung von mehr als nur einem Eingangs Ports in Node-Red.
-Diese Erweiterung öffnet die Tür zur intuitiven Implementirung von grundlegenden Logik bausteinen.
+Die grundlegende Erweiterung dieses Projekts ist die Unterstützung von mehr als nur einem Eingangs Ports in Node-Red.
+Diese Erweiterung öffnet die Tür zur intuitiven Implementierung von grundlegenden Logik Bausteinen.
 
 # Ein & Ausgänge
 
-Zur Kommunkation zwichem dem Editor und der Hardware wird [MQTT](https://mqtt.org/) verwendet.
-Nachrichten in MQTT werden in _Gruppen_ gennat `Topics` versant. Dabei sind the _Informatinen_ gennat `Payload` als text formatirt.
+Zur Kommunikation zwischen dem Editor und der Hardware wird [MQTT](https://mqtt.org/) verwendet.
+Nachrichten in MQTT werden in _Gruppen_ genannt `Topics` versand. Dabei sind the _Informationen_ genannt `Payload` als text formatiert.
 
 Beispiel:
 <table border="1">
@@ -39,7 +39,7 @@ Die Funktion dieser Nodes basiert auf einer hardware Config Datei.
 Diese sollte ihnen zur Verfügung gestellt werden. 
 <br/> Bsp.: [DevSetup.json](https://github.com/MaxTrautwein/TAR-Weiterentwicklung-IoT-Tor/blob/master/Doc/Configs/Setup/DevSetup.json)
 
-_(Alternative erfahren sie [hir](https://github.com/MaxTrautwein/TAR-Weiterentwicklung-IoT-Tor/wiki/Setup-Hardware-Config-File) wie sie einen solche Datei erstellen können)_
+_(Alternative erfahren sie [hier](https://github.com/MaxTrautwein/TAR-Weiterentwicklung-IoT-Tor/wiki/Setup-Hardware-Config-File) wie sie einen solche Datei erstellen können)_
 
 ## Einfügen der Configuration node
 Beim Erstmaligem einfügen von einer IO Node muss eine `hardware-config` erstellt werden.
@@ -47,7 +47,7 @@ Dazu wird das oben beschriebene `.json` Dokument benötigt.
 
 <details>
 <summary>
-Schritt für Schritt Anleitung hir
+Schritt für Schritt Anleitung hier
 </summary>
 
 Öffnen sie das Konfigurations Fenster der Input oder Output node
@@ -59,7 +59,7 @@ Und klicken sie auf den Stift um eine neu hinzuzufügen.
 [[/images/editConfigNode.png|Konfig Fenster hardware-config node]]
 
 in das Feld `Config` fügen sie dann den Inhalt der Datei `*.json` ein.
-Durch den Click auf hinzufügen ist der Prozess abgeschlossen.
+Durch den Klick auf hinzufügen ist der Prozess abgeschlossen.
 
 Für alle weiteren fälle können sie nun die Datei aus dem dropdown Menü auswählen.
 </details>
@@ -78,5 +78,5 @@ _[Details zu Wildecards können sie in der Spezifikation nachlesen.](https://doc
 
 Output nodes ermöglichen die Umsetzung von `True`/`False`Wertigkeiten auf MQTT Nachrichten.
 
-Hir sollte der Ausgang mit einer `mqtt out` node verbunden sein.
+Hier sollte der Ausgang mit einer `mqtt out` node verbunden sein.
 

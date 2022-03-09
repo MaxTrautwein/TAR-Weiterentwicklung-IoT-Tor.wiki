@@ -5,7 +5,7 @@ Sollten sie ein Offizielles build von Tasmota verwenden, so können sie den [Web
 Für den ESP32 habe ich den offiziellen Docker Container etwas angepasst.
 Dies beschleunigt den Prozess.
 
-Sie finden das Repository hir: https://github.com/MaxTrautwein/docker-tasmota
+Sie finden das Repository hier: https://github.com/MaxTrautwein/docker-tasmota
 
 Mit `docker build -t docker-tasmota .` können sie den Container erstellen.
 
@@ -17,21 +17,21 @@ docker run -ti --rm -v <PATH/TO/GIT/REPO>:/tasmota docker-tasmota -e tasmota32
 ## 1.3 Eigens Build Flashen
 
 Für den Fall dass sie ein selbst kompiliertes build verwenden möchten, empfehle ich die Verwendung des `esptool`. 
-<br>Die offizielle Tasmota Anleitung hierzu finden sie [hir](https://tasmota.github.io/docs/ESP32/#flashing).
+<br>Die offizielle Tasmota Anleitung hierzu finden sie [hier](https://tasmota.github.io/docs/ESP32/#flashing).
 
 
 # 2. Kommunikation herstellen & Funktion prüfen
 Nachdem sie Ihr gerät zum ersten mal programmiert haben oder vollständig zurückgesetzt haben müssen sie die Erstkonfiguration durchführen.
-Die Anleitung finden sie [hir](https://tasmota.github.io/docs/Getting-Started/#initial-configuration).
+Die Anleitung finden sie [hier](https://tasmota.github.io/docs/Getting-Started/#initial-configuration).
 
 
 # 2.1 Config Strings
 Config Strings Können verwendet werden um eine Konfiguration schnell abzuschließen.
 Dazu muss ihnen ein Config String für ihre spezielle Hardware vorliegen.
-Einen Überblick von öffentlich geteilten Konfigurationen finden sie [hir](https://templates.blakadder.com/index.html). 
+Einen Überblick von öffentlich geteilten Konfigurationen finden sie [hier](https://templates.blakadder.com/index.html). 
 <br>Sollten sie über keinen passenden verfügen, dann müssen sie sich einen [selbst erstellen](#22-individuelle-konfiguration). 
 
-Um die Configuration zu laden wechseln sie bitte auf die Konfigurationsseite von Tasmota. <br>`Configuration`-->`Configure Other`
+Um die Konfiguration zu laden wechseln sie bitte auf die Konfigurationsseite von Tasmota. <br>`Configuration`-->`Configure Other`
 
 Dort können sie die Konfiguration einfügen. Nach der Bestätigung über `Save` ist die gewählte Konfiguration nach einem Neustart verfügbar.
 

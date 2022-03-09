@@ -46,7 +46,7 @@
           <td>20<br>
           </td>
           <td>Maximale Breite Tablet </td>
-          <td>Chrome Book Duet<br>
+          <td>Chromebook Duet<br>
           </td>
           <td>10"<br>
           </td>

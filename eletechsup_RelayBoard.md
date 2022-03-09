@@ -28,7 +28,7 @@ Diese Seite enthält detaillierte Informationen über die einzelnen befehle.
   </tr>
 </table>
 
-Für die Aufgeführten Befehle wir angenommen dass das Modul die Adresse `0x01` besitzt.
+Für die Aufgeführten Befehle wird angenommen dass das Modul die Adresse `0x01` besitzt.
 
 ## Register
 <table>
@@ -98,7 +98,82 @@ Für die Aufgeführten Befehle wir angenommen dass das Modul die Adresse `0x01` 
 
 ## Bekannte Befehle für das Modbus Modul
 
-Die hier gelisteten befehle sind ohne CRC. Sollten sie diese manuell über ein Terminal Programm senden wollen, so müssen sie noch den 16 bit CRC Manuell Berechnen.
+Die hier aufgelisteten befehle sind ohne CRC. Sollten sie diese manuell über ein Terminalprogramm  senden wollen, so müssen sie noch den 16 bit CRC Manuell Berechnen.
+
+## 0x01 Read Coil Status
+Scheint nicht unterstützt 
+
+## 0x02 Read Input Status
+Scheint nicht unterstützt 
+
+## 0x03 Lese Register
+
+Nachricht Aufbau:
+```
+[1 Byte Adresse] [1 Byte Funktion] [2 Byte Register Start] [2 Byte Register anzahl]
+```
+`[1 Byte Adresse]` Die adresse des Moduls --> `0x01`
+<br/>`[1 Byte Funktion]` die Funktion --> `0x03`
+<br/>`[2 Byte Register Start]` Das erste Register welches ausgelesen werden soll
+<br/>`[2 Byte Register anzahl]` Die anzahl der zu lesenden register
+
+Aufbau der Antwort:
+```
+[1 Byte Adresse] [1 Byte Funktion] [2 Byte Mystery] [2 Byte Register] 
+```
+`[1 Byte Adresse]` Die adresse des Moduls --> `0x01`
+<br/>`[1 Byte Funktion]` die Funktion --> `0x03`
+<br/>`[2 Byte Mystery]` ??? immer `0x02 0x00`
+<br/>`[2 Byte Register]` ??? --> An: `0x01 0x79` | Aus: `0x00 0xB8`
+
+### Relais Status
+Register `0x00 0x00` bis `0x00 0x08`
+
+### Input Register:
+Register `0x00 0x81` bis `0x00 0x87`
+
+### Spezielles:
+<table>
+      <tbody>
+        <tr>
+          <td>Name</td>
+          <td>Register Start</td>
+          <td style="height: 20px;">Register anzahl</td>
+        </tr>
+        <tr>
+          <td>I/O Linking</td>
+          <td>0x00 0xFD </td>
+          <td>0x00 0x01</td>
+        </tr>
+        <tr>
+          <td>Baud Lesem<br>
+          </td>
+          <td>0x00 0xFE<br>
+          </td>
+          <td>0x00 0x01<br>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+
+
+Beispiele:
+```
+Lese Status Relais 1
+Tx: 0x01 0x03 0x00 0x01 0x00 0x01
+
+Rx Wenn Relais 1 An:
+0x01 0x03 0x02 0x00 0x01 0x79
+
+Rx Wenn Relais 1 Aus:
+0x01 0x03 0x02 0x00 0x00 0xB8
+```
+
+## 0x04 Read Input Registers
+Scheint nicht unterstützt 
+
+## 0x05 Force Single Coil 
+Scheint nicht unterstützt 
 
 ## 0x06 Set Register
 
@@ -120,12 +195,12 @@ Nachricht Aufbau:
           <td>Bemerkung</td>
         </tr>
         <tr>
-          <td>An Schalten</td>
+          <td>Anschalten</td>
           <td>0x01 0x00</td>
           <td>Relais bestromen</td>
         </tr>
         <tr>
-          <td>Aus Schalten</td>
+          <td>Ausschalten</td>
           <td>0x02 0x00</td>
           <td>Relais Spannungsfrei</td>
         </tr>
@@ -163,23 +238,101 @@ Nachricht Aufbau:
         <tr>
           <td>Name</td>
           <td>Register</td>
-          <td>Bytes</td>
+          <td style="height: 20px;">Bytes</td>
           <td>Bemerkung</td>
         </tr>
         <tr>
-          <td>Alle An</td>
+          <td>Alle Relais An</td>
           <td>0x00 0x00</td>
           <td>0x07 0x00</td>
           <td>Alle Relais bestromen</td>
         </tr>
         <tr>
-          <td>Alle Aus</td>
+          <td>Alle Relais Aus</td>
           <td>0x00 0x00</td>
           <td>0x08 0x00</td>
           <td>Alle Relais Spannungsfrei</td>
         </tr>
+        <tr>
+          <td>I/O Unrelated<br>
+          </td>
+          <td>0x00 0xFD<br>
+          </td>
+          <td>0x00 0x00<br>
+          </td>
+          <td><br>
+          </td>
+        </tr>
+        <tr>
+          <td>I/O Toggle<br>
+          </td>
+          <td>0x00 0xFD </td>
+          <td>0x00 0x01</td>
+          <td><br>
+          </td>
+        </tr>
+        <tr>
+          <td>I/O Latch </td>
+          <td>0x00 0xFD </td>
+          <td>0x00 0x02 </td>
+          <td><br>
+          </td>
+        </tr>
+        <tr>
+          <td>I/O Momentary </td>
+          <td>0x00 0xFD </td>
+          <td>0x00 0x03 </td>
+          <td><br>
+          </td>
+        </tr>
+        <tr>
+          <td>Baud 1200<br>
+          </td>
+          <td>0x00 0xFE<br>
+          </td>
+          <td>0x00 0x00<br>
+          </td>
+          <td><br>
+          </td>
+        </tr>
+        <tr>
+          <td>Baud 2400</td>
+          <td>0x00 0xFE </td>
+          <td>0x00 0x01 </td>
+          <td><br>
+          </td>
+        </tr>
+        <tr>
+          <td>Baud 4800</td>
+          <td>0x00 0xFE </td>
+          <td>0x00 0x02 </td>
+          <td><br>
+          </td>
+        </tr>
+        <tr>
+          <td>Baud 9600</td>
+          <td>0x00 0xFE </td>
+          <td>0x00 0x03 </td>
+          <td><br>
+          </td>
+        </tr>
+        <tr>
+          <td>Baud 19200</td>
+          <td>0x00 0xFE </td>
+          <td>0x00 0x04 </td>
+          <td><br>
+          </td>
+        </tr>
+        <tr>
+          <td>Factory Reset<br>
+          </td>
+          <td>0x00 0xFE </td>
+          <td>0x00 0x05 </td>
+          <td>Factory Reset<br>
+          </td>
+        </tr>
       </tbody>
-</table>
+    </table>
 
 
 ### Beispiele:
@@ -197,45 +350,21 @@ Relais 8 Aus:
 0x01 0x06 0x00 0x08 0x02 0x00
 ```
 
+## 0x0F Force Multiple Coils
+
+Scheint nicht unterstützt
+
 ## 0x10 Schreibe Mehrere
 
-Scheint nicht unterstützt 
+Pending Check
+>0X10 function code (only supports 0x0001-0x0008 registers)
 
-## 0x03 Lese Register
-Nachricht Aufbau:
-```
-[1 Byte Adresse] [1 Byte Funktion] [2 Byte Register Start] [2 Byte Register anzahl]
-```
-`[1 Byte Adresse]` Die adresse des Moduls --> `0x01`
-<br/>`[1 Byte Funktion]` die Funktion --> `0x03`
-<br/>`[2 Byte Register Start]` Das erste Register welches ausgelesen werden soll
-<br/>`[2 Byte Register anzahl]` Die anzahl der zu lesenden register
+>Open all：01 10 00 01 00 08 10 01 00 01 00 01 00 01 00 01 00 01 00 01 00 01 00 89 3A
 
+>Close Channels1-4：01 10 00 01 00 04 08 02 00 02 00 02 00 02 00 CB 5A
 
-Aufbau der Antwort:
-```
-[1 Byte Adresse] [1 Byte Funktion] [2 Byte Mystery] [2 Byte Register] 
-```
-`[1 Byte Adresse]` Die adresse des Moduls --> `0x01`
-<br/>`[1 Byte Funktion]` die Funktion --> `0x03`
-<br/>`[2 Byte Mystery]` ??? immer `0x02 0x00`
-<br/>`[2 Byte Register]` ??? --> An: `0x01 0x79` | Aus: `0x00 0xB8`
+>Close Channels 5-8：01 10 00 05 00 04 08 02 00 02 00 02 00 02 00 3A 95
 
-Beispiele:
-```
-Lese Status Relais 1
-Tx: 0x01 0x03 0x00 0x01 0x00 0x01
-
-Rx Wenn Relais 1 An:
-0x01 0x03 0x02 0x00 0x01 0x79
-
-Rx Wenn Relais 1 Aus:
-0x01 0x03 0x02 0x00 0x00 0xB8
-```
-
-## 0x05 Write Coil
-
-Scheint nicht unterstützt 
 
 
 ## Quellen / Weitere Referenzen

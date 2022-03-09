@@ -18,10 +18,10 @@ Dieser kann hier: https://www.raspberrypi.org/software/ heruntergeladen werden.
 Mithilfe des GUI kann nun eine Version ausgewählt werden.
 Für **Production** oder **erfahrene Nutzer** empfiehlt sich eine `Headless Image`.
  
-Für **Anfänger** oder einige **Entwicklungszwecke** kann eine vollständige Desktopinstallation von Nutzen sein.
+Für **Anfänger** oder einige **Entwicklungszwecke** kann eine vollständige Desktop Installation von Nutzen sein.
  
 ### 1.3 Headless Installation konfigurieren
-Im Falle einer Desktopinstallation ist dieser Schritt nicht unbedingt notwendig, da diese Konfiguration auch in UI vorgenommen werden kann.
+Im Falle einer Desktop Installation ist dieser Schritt nicht unbedingt notwendig, da diese Konfiguration auch in UI vorgenommen werden kann.
  
 _Als Referenz für diesen Schritt gilt: https://www.raspberrypi.org/documentation/configuration/wireless/headless.md_
  
@@ -43,7 +43,7 @@ network={
 }
 ```
 Hier sind noch einige individuelle Anpassungen nötig.<br/>
-Für `<Insert 2 letter ISO 3166-1 country code here>` ist innerhalb Deutschlands `DE` einzusetzen. <br/>_Sollten Sie sich außerhalb von Deutschland befinden, so prüfen Sie bitte die **ISO 3166-1** nch dem korrektem Code_
+Für `<Insert 2 letter ISO 3166-1 country code here>` ist innerhalb Deutschlands `DE` einzusetzen. <br/>_Sollten Sie sich außerhalb von Deutschland befinden, so prüfen Sie bitte die **ISO 3166-1** nach dem korrekten Code_
 <br/>Für `<Name of your wireless LAN>` den Namen Ihres WLAN Netzwerkes
 <br/>Für `<Password for your wireless LAN>` das dazugehörige Passwort
  
@@ -60,7 +60,7 @@ Für die ssh Verbindung sind folgende Daten zu beachten:
 <br/>Benutzername: `pi`
 <br/>Passwort: `raspberry`
  
-_Im Falle einer Desktopinstallation ohne ssh jetzt bitte das Terminal öffnen_
+_Im Falle einer Desktop Installation ohne ssh jetzt bitte das Terminal öffnen_
  
 ### 2.1 Update
  
@@ -130,7 +130,7 @@ node-red-restart
  
 Die primäre Konfigurationsdatei von Mosquitto befindet sich standardmäßig unter `/etc/mosquitto/mosquitto.conf`
 <br/>Diese sollte jedoch bei ihrem Ursprung beibehalten werden.
-Platzieren Sie Ihre Configuration(en) unter `/etc/mosquitto/conf.d/<SOME_NAME>.conf`
+Platzieren Sie Ihre Konfiguration(en) unter `/etc/mosquitto/conf.d/<SOME_NAME>.conf`
 Ich habe in diesen Fall `/etc/mosquitto/conf.d/00_IoT_TorModell.conf` gewählt.
 <br>Diese Datei enthält folgenden [Inhalt](https://raw.githubusercontent.com/MaxTrautwein/TAR-Weiterentwicklung-IoT-Tor/master/Doc/Configs/mosquitto_dev.conf):
 ```
@@ -161,7 +161,7 @@ test:$7$101$Hvvd6ck7zBB37A5o$j5K5OVlIXwYL1K5d0nYbpZNArflshvS+lglcm04ubOgK7YvKkMT
 Um die ersten Tests möglichst einfach durchzuführen wird ein weiteres Paket benötigt.
 Dieses kann mit `sudo apt-get install mosquitto-clients` installiert werden.
  
-_Für diesen Teil ist es erforderlich zwei separate Terminalinstanzen offen zu haben._
+_Für diesen Teil ist es erforderlich zwei separate Terminal Instanzen offen zu haben._
  
 **Subscribe to a Topic**
 ```
@@ -221,7 +221,7 @@ Restart samba
 
 ### 2.6 NTP Server Setup
 Damit Tasmota ordnungsgemäß arbeiten kann benötigt es einen Zeit Server.
-Zum austauch der zeitinformationen wird das NTP (Network Time Protocol) verwendet.
+Zum austausch der zeitinformationen wird das NTP (Network Time Protocol) verwendet.
 
 **NTP Server Installieren**
 ```
