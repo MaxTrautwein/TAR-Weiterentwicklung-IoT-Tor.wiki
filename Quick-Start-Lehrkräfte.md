@@ -7,10 +7,15 @@ Ein Lernsystem besteht grundsätzlich aus:
 - **einem** Controller (Raspberry PI, Docker Container)
 - **einem oder mehreren** Lern-Objekt(en)
 
+[[/images/TopLevel_Arch.svg|Arch]]
+
 ## Controller
+
+[[/images/Controller.svg|Controller]]
 Der Controller bietet mehrere Dienste an.
 - MQTT Broker → Für die Kommunikation mit den Lern-Objekt(en)
 - Node-Red → Benutzeroberfläche
+- NTP Server → Um Tasmota eine Aktuelle zeit zur Verfügung zu stellen
 
 Zum Hosten des Controllers bieten sich ihnen mehrere Optionen:
 - [Direkt Installation auf Raspberry Pi](https://github.com/MaxTrautwein/TAR-Weiterentwicklung-IoT-Tor/wiki/Pi-Setup)
@@ -21,6 +26,8 @@ Um das Lern-Objekt in die Node-Red Umgebung des Controllers einzubinden wird ein
 <br/>[Alle Informationen  zum erstellen dieser finden sie hir.](https://github.com/MaxTrautwein/TAR-Weiterentwicklung-IoT-Tor/wiki/Setup-Hardware-Config-File)
 
 ## Lern-Objekt
+
+[[/images/Lernobject.svg|Lernobject]]
 Als Lern-Objekt können verschiedene elektronische Geräte verwendet werden.
 <br>Die **einzigste Bedingung** ist dass das gerät über MQTT Kommunizieren kann.
 
