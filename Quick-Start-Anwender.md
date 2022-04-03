@@ -80,3 +80,45 @@ Output nodes ermöglichen die Umsetzung von `True`/`False`Wertigkeiten auf MQTT 
 
 Hier sollte der Ausgang mit einer `mqtt out` node verbunden sein.
 
+
+# Erste Schritte & Expertentier Vorlagen
+
+Lesen, Sehen und Hören ist gut, aber durch selbst experimentieren lernt man immer noch am meisten.
+
+### Beispiele Importiren
+Die unten genanten Beispiele können sie ganz einfach in ihr Setup Importiren.
+
+[[/images/Import_main_ano.png|Import_main]]
+
+1. Hauptmenü in der oberen rechten ecke öffnen
+2. Auf `Import` Klicken
+
+Es öffnet sich der folgende Import Dialog:
+[[/images/Import_view.png|Import_view]]
+
+Nun haben sie Die Wahl zwischen zwei Optionen um die Vorlage zu Importiren.
+- Wenn Sie sich die Vorlage Heruntergeladen haben, so können sie diese über den Knopf `Datei für Import auswählen` auswählen.
+- Alternativ können sie den Inhalt der Vorlage in ihre Zwischenablage Kopieren und un dem rötlich gefärbten Feld in der Mitte einfügen.
+
+Mit dem Klick auf `Import` in der Rechten unteren Ecke wird das Beispiel ihrem Editor Hinzugefügt
+
+## Editor Nodes Beispiel
+
+https://github.com/MaxTrautwein/TAR-Weiterentwicklung-IoT-Tor/blob/master/Doc/Templates/Editor_AllNodesSample.json
+
+
+## Web Interface Nodes Beispiel
+
+https://github.com/MaxTrautwein/TAR-Weiterentwicklung-IoT-Tor/blob/master/Doc/Templates/Web_AllNodesSample.json
+
+## MQTT Beispiel
+
+https://github.com/MaxTrautwein/TAR-Weiterentwicklung-IoT-Tor/blob/master/Doc/Templates/MQTT_Intro.json
+
+## eletechsup N4D8B08 Relay Board Web Interface Beispiel
+
+https://github.com/MaxTrautwein/TAR-Weiterentwicklung-IoT-Tor/blob/master/Doc/Templates/RelayBoard_WebInterface.json
+
+## System Demo
+
+https://github.com/MaxTrautwein/TAR-Weiterentwicklung-IoT-Tor/blob/master/Doc/Templates/SystemDemo.json
