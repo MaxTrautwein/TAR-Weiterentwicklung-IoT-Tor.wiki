@@ -12,6 +12,7 @@ Ein Lernsystem besteht grundsätzlich aus:
 ## Controller
 
 [[/images/Controller.svg|Controller]]
+
 Der Controller bietet mehrere Dienste an.
 - MQTT Broker → Für die Kommunikation mit den Lern-Objekt(en)
 - Node-Red → Benutzeroberfläche
@@ -28,6 +29,7 @@ Um das Lern-Objekt in die Node-Red Umgebung des Controllers einzubinden wird ein
 ## Lern-Objekt
 
 [[/images/Lernobject.svg|Lernobject]]
+
 Als Lern-Objekt können verschiedene elektronische Geräte verwendet werden.
 <br>Die **einzigste Bedingung** ist dass das gerät über MQTT Kommunizieren kann.
 
@@ -41,3 +43,7 @@ Beispiele für Lern-Objekte:
 - IoT Gartenanlage
 - Smart Lampe
 - Co2 Überwachung
+
+## System Übersicht
+
+[[/images/Netzwerk.svg|Netzwerk]]
