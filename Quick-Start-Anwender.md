@@ -81,7 +81,7 @@ Output nodes ermöglichen die Umsetzung von `True`/`False`Wertigkeiten auf MQTT 
 Hier sollte der Ausgang mit einer `mqtt out` node verbunden sein.
 
 
-# Erste Schritte & Expertentier Vorlagen
+# Erste Schritte & Experimentier Vorlagen
 
 Lesen, Sehen und Hören ist gut, aber durch selbst experimentieren lernt man immer noch am meisten.
 
@@ -104,21 +104,42 @@ Mit dem Klick auf `Import` in der Rechten unteren Ecke wird das Beispiel ihrem E
 
 ## Editor Nodes Beispiel
 
+Beispiel aller hinzugefügter Nodes zum testen im Editor
+
 https://github.com/MaxTrautwein/TAR-Weiterentwicklung-IoT-Tor/blob/master/Doc/Templates/Editor_AllNodesSample.json
 
+[[/images/EditorNodesSample.png|EditorNodesSample]]
 
 ## Web Interface Nodes Beispiel
 
+Beispiel aller hinzugefügter Nodes mit Steuerung über das WebInterface.
+Einschließlich graphischer Darstellung des zeitlichen Verlaufs.
+
 https://github.com/MaxTrautwein/TAR-Weiterentwicklung-IoT-Tor/blob/master/Doc/Templates/Web_AllNodesSample.json
+
+[[/images/WebInterfaceNodesSample.png|WebInterfaceNodesSample]]
 
 ## MQTT Beispiel
 
+Beispiele zum einstig in MQTT Kommunikation.
+
 https://github.com/MaxTrautwein/TAR-Weiterentwicklung-IoT-Tor/blob/master/Doc/Templates/MQTT_Intro.json
+
+[[/images/MQTTSample.png|MQTTSample]]
 
 ## eletechsup N4D8B08 Relay Board Web Interface Beispiel
 
+Steuerung des [eletechsup N4D8B08 - 8I50 Multifunction RS485 Relay Board](https://github.com/MaxTrautwein/TAR-Weiterentwicklung-IoT-Tor/wiki/eletechsup_RelayBoard) über ein Web Interface.
+Benötigt die [Tasmota Erweiterung](https://github.com/MaxTrautwein/TAR-Weiterentwicklung-IoT-Tor/wiki/Tasmota-ModbusBridge)
+
 https://github.com/MaxTrautwein/TAR-Weiterentwicklung-IoT-Tor/blob/master/Doc/Templates/RelayBoard_WebInterface.json
+
+[[/images/RelayBoard.png|RelayBoard]]
 
 ## System Demo
 
+System Demonstrations Flow.
+
 https://github.com/MaxTrautwein/TAR-Weiterentwicklung-IoT-Tor/blob/master/Doc/Templates/SystemDemo.json
+
+[[/images/SystemDemo.png|SystemDemo]]
