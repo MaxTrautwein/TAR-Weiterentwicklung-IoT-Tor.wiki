@@ -19,5 +19,4 @@ _Bitte Prüfen sie die Verfügbarkeit der pins auf der offiziellen [Dokumentatio
 
 ### Schaltbild:
 
-TODO
-
+[[/images/ModbusDiagram.jpg|ModbusDiagram]]
