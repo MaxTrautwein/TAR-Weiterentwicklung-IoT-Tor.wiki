@@ -33,12 +33,13 @@ Diese Erweiterungen sind in Forks der Originalprojekte untergebracht. Dies ermö
 Node-red wurde erweitert um mehr als nur einen Eingang zu unterstützen. 
 [Forked node-red](https://github.com/MaxTrautwein/node-red/tree/Multi_Input_Support)
 
-
+### Tasmota
 Tasmota wurde erweitert um es zu ermöglichen beliebige Modbus Nachrichten zu senden.
-[Forked Tasmota](https://github.com/MaxTrautwein/Tasmota/tree/modbus_bridge)
+[Forked Tasmota](https://github.com/MaxTrautwein/Tasmota/tree/modbus_bridge_b)
 
 ## Weitere Dokumentationen:
 
 [ESP32 & Modbus](https://github.com/MaxTrautwein/TAR-Weiterentwicklung-IoT-Tor/wiki/ESP32-Modbus)
 <br/>[eletechsup RelayBoard](https://github.com/MaxTrautwein/TAR-Weiterentwicklung-IoT-Tor/wiki/eletechsup_RelayBoard)
+<br/>[Node-Red Dashboard Tipps](https://github.com/MaxTrautwein/TAR-Weiterentwicklung-IoT-Tor/wiki/node-red-dashboard)
 
