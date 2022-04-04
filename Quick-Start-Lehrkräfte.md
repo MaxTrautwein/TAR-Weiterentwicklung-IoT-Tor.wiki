@@ -24,18 +24,18 @@ Zum Hosten des Controllers bieten sich ihnen mehrere Optionen:
 - Direkt Installation auf anderen Linux Systemen **(nicht empfohlen)** Nutzen sie stattdessen Docker.
 
 Um das Lern-Objekt in die Node-Red Umgebung des Controllers einzubinden wird eine Konfigurationsdatei benötigt. 
-<br/>[Alle Informationen  zum erstellen dieser finden sie hir.](https://github.com/MaxTrautwein/TAR-Weiterentwicklung-IoT-Tor/wiki/Setup-Hardware-Config-File)
+<br/>[Alle Informationen  zum Erstellen dieser finden sie hier.](https://github.com/MaxTrautwein/TAR-Weiterentwicklung-IoT-Tor/wiki/Setup-Hardware-Config-File)
 
 ## Lern-Objekt
 
 [[/images/Lernobject.svg|Lernobject]]
 
 Als Lern-Objekt können verschiedene elektronische Geräte verwendet werden.
-<br>Die **einzigste Bedingung** ist dass das gerät über MQTT Kommunizieren kann.
+<br>Die **einzigste Bedingung** ist, dass das Gerät über MQTT kommunizieren kann.
 
-Sollte die option bestehen, so empfehle ich die Verwendung von [Tasmota](https://tasmota.github.io/docs/) hierfür. Eine Referenz für das Tasmota Setup finden sie [hir](https://github.com/MaxTrautwein/TAR-Weiterentwicklung-IoT-Tor/wiki/Tasmota-Setup).
+Sollte die Option bestehen, so empfehle ich die Verwendung von [Tasmota](https://tasmota.github.io/docs/) hierfür. Eine Referenz für das Tasmota Setup finden Sie [hier](https://github.com/MaxTrautwein/TAR-Weiterentwicklung-IoT-Tor/wiki/Tasmota-Setup).
 
-Sollten sie Tasmota nicht verwenden können oder wollen, dann müssen sie selbst mit ihrem gewähltem system die MQTT Kommunikation mit dem [Controller](#Controller) umsetzen.
+Sollten Sie Tasmota nicht verwenden können oder wollen, dann müssen Sie selbst mit ihrem gewähltem System die MQTT Kommunikation mit dem [Controller](#Controller) umsetzen.
 
 Beispiele für Lern-Objekte:
 - IoT Tor

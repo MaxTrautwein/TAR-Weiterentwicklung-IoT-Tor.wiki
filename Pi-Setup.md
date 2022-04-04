@@ -4,8 +4,8 @@ Dieser Guide soll Ihnen zeigen wie Sie einen Raspberry Pi für Node Red mit eige
  
 ## 0. Pi Auswählen
  
-Bevor mit dem Setup begonnen werden kann gilt es einen Raspberry Pi auszuwählen.
-Ich empfehle mindestens einen PI 3 zu wählen, jedoch ist es denkbar das dieses Setup auch mit älteren modellen möglich ist.
+Bevor mit dem Setup begonnen werden kann, gilt es einen Raspberry Pi auszuwählen.
+Ich empfehle mindestens einen PI 3 zu wählen, jedoch ist es denkbar, dass dieses Setup auch mit älteren Modellen möglich ist.
  
  
 ## 1. Pi flashen
@@ -28,7 +28,7 @@ _Als Referenz für diesen Schritt gilt: https://www.raspberrypi.org/documentatio
 ---
 **WIFI Config**
  
-Auf der SD Karte auf welcher das image gebrannt wurde, wird nun eine Datei mit dem Namen `wpa_supplicant.conf` erstellt.
+Auf der SD Karte auf welcher das Image gebrannt wurde, wird nun eine Datei mit dem Namen `wpa_supplicant.conf` erstellt.
 _Wichtig ist, es handelt sich um eine `.conf` und **nicht** um eine `.conf.txt` Datei._
  
 Folgender Inhalt ist einzufügen:
@@ -158,7 +158,7 @@ test:$7$101$Hvvd6ck7zBB37A5o$j5K5OVlIXwYL1K5d0nYbpZNArflshvS+lglcm04ubOgK7YvKkMT
  
 **Erste Tests mit dem Broker**
  
-Um die ersten Tests möglichst einfach durchzuführen wird ein weiteres Paket benötigt.
+Um die ersten Tests möglichst einfach durchzuführen, wird ein weiteres Paket benötigt.
 Dieses kann mit `sudo apt-get install mosquitto-clients` installiert werden.
  
 _Für diesen Teil ist es erforderlich zwei separate Terminal Instanzen offen zu haben._
@@ -209,7 +209,7 @@ guest ok = yes
 #für den Fall dass der Ordner noch nicht existiert
 mkdir NodeRed
  
-#Schreib rechte anpassen
+#Schreib Rechte anpassen
 sudo chmod 0777 NodeRed/
 ```
  
@@ -220,8 +220,8 @@ Restart samba
 ```
 
 ### 2.6 NTP Server Setup
-Damit Tasmota ordnungsgemäß arbeiten kann benötigt es einen Zeit Server.
-Zum austausch der zeitinformationen wird das NTP (Network Time Protocol) verwendet.
+Damit Tasmota ordnungsgemäß arbeiten kann, benötigt es einen Zeit-Server.
+Zum Austausch der Zeitinformationen wird das NTP (Network Time Protocol) verwendet.
 
 **NTP Server Installieren**
 ```

@@ -1,14 +1,14 @@
 Welcome to the TAR-Weiterentwicklung-IoT-Tor wiki!
 
-# Zeil des Projects
+# Ziel des Projects
 
-Ziel ist es Berufsschülern die Möglichkeit zu bieten mit IoT Systemen im vergleich zu klassischen SPS Systemen in Kontakt zu treten.
+Ziel ist es Berufsschülern*innen die Möglichkeit zu bieten mit IoT Systemen im vergleich zu klassischen SPS Systemen in Kontakt zu treten.
 
-Dabei sind die Kenntnisse der Schüler zu beachten.
-Der Großteil der Schüler wird keine oder nur sehr geringe Kenntnisse über Programmiersprachen wie JavaScript besitzen.
+Dabei sind die Kenntnisse der Schüler*innen zu beachten.
+Der Großteil der Schüler*innen wird keine oder nur sehr geringe Kenntnisse über Programmiersprachen wie JavaScript besitzen.
 Durch das hinzufügen von grundlegenden Logik operations Blöcken wird ein Einstieg ermöglicht.
 
-Die Schüler / Lehrer haben dann die Option zu einem späteren Zeitpunkt auf das System zurückzukommen und es auf erweiterte Weise zu steuern.
+Die Schüler*innen / Lehrkraft haben dann die Option zu einem späteren Zeitpunkt auf das System zurückzukommen und es auf erweiterte Weise zu steuern.
 <br/>z.B.: C# MQTT Interface, Python MQTT Interface, JavaScript, ...
 
 _Selbstverständlich ist es auch möglich dieses Projekt für nicht schulische Zwecke zu nutzen._

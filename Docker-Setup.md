@@ -31,7 +31,7 @@ Der Parameter `-p` bindet den Container Internen Port 1880 auf den lokalen Port 
 Dies ermöglicht im folgenden den Zugriff auf das Node Red interface unter [localhost:1880](http://localhost:1880).
 Der zweite Aufruf gibt den Port für den Broker frei.
  
-Der Parameter `--cap-add` erlaubt dem Container zusätzliche rechte welche für den NTP Server benötigt werden.
+Der Parameter `--cap-add` erlaubt dem Container zusätzliche Rechte welche für den NTP Server benötigt werden.
  
 _Der run Befehl unterstützt auch noch weitere Parameter. Erwähnenswert ist hier der Parameter `-v`, dieser erlaubt es einen lokalen Pfad für den Container freizugeben. Unglücklicherweise ist dies mit einer Funktionalität, welche in diesem Setup benötigt wird inkompatible, weshalb es hier nicht verwendet wird._
  

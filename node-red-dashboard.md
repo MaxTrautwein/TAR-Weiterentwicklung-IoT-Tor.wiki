@@ -1,4 +1,4 @@
-[node-red-dashboard](https://flows.nodered.org/node/node-red-dashboard) ist eine Offizielle Node Erweiterung von Node Red.
+[node-red-dashboard](https://flows.nodered.org/node/node-red-dashboard) ist eine offizielle Node Erweiterung von Node Red.
 
 
 # Tipps

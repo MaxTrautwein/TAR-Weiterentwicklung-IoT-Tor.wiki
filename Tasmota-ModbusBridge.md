@@ -1,9 +1,9 @@
 Dies ist die Dokumentation der Befehle welche in https://github.com/MaxTrautwein/Tasmota/tree/modbus_bridge_b hinzugefügt wurden. Sowie Informationen wie diese verwendet werden können.
 
-# Modbus-Bridge Konfigurieren
+# Modbus-Bridge konfigurieren
 
 Vom Hauptmenü des Tasmota Webinterfaces wechseln sie in das `Configuration` Untermenü.
-Je nach ihrer Konfiguration können sie nun unter `Configure Module` oder `Configure Template` die Pins ihres ESP32 Moduls Konfigurieren.
+Je nach ihrer Konfiguration können sie nun unter `Configure Module` oder `Configure Template` die Pins ihres ESP32 Moduls konfigurieren.
 Dort können sie nun die Pins wählen welche sie für die Kommunikation verwenden wollen.
 
 _Zu beachten ist dass keine freie Wahl besteht, mehr Infos unter: https://github.com/MaxTrautwein/TAR-Weiterentwicklung-IoT-Tor/wiki/ESP32-Modbus_
@@ -17,15 +17,15 @@ Nach dem Speichern Steht ihnen die Funktionalität zur Verfügung.
 # MQTT Kommunikation
 
 Ist die oben beschribene Konfiguration abgeschlossen so stehen ihnen zwei neue befehle zur Verfügung:
-- `mqttbridgeconf`→ Zum Konfigurieren der Kommunikation
+- `mqttbridgeconf`→ Zum konfigurieren der Kommunikation
 - `mqttbridge`→ Zum Senden von Daten
 
 ## Konfiguration
 
-Das Kommando zum Konfigurieren lautet `mqttbridgeconf`
+Das Kommando zum konfigurieren lautet `mqttbridgeconf`
 
 Als parameter wird ein JSON object erwartet.
-- mit `Baud` lässt sich die Gewünschte Baudrate Konfigurieren _(Standard ist 9600 `3`)_
+- mit `Baud` lässt sich die Gewünschte Baudrate konfigurieren _(Standard ist 9600 `3`)_
 - mit `Config` kann die Konfiguration des Ports festgelegt werden _(Standard ist 8N1 `0`)_
 ```json
 {
@@ -57,7 +57,7 @@ Es Besteht die Möglichkeit entweder beide werte gleichzeitig anzupassen order n
 
 Zum senden von Daten kann das Kommando `mqttbridge` verwendet werden.
 
-Die Daten müssen folgendem format übertragen werden:
+Die Daten müssen folgendem Format übertragen werden:
 ```json
 {
     "Address":"0x<add>",
@@ -95,11 +95,11 @@ Sollen Daten korrekt Empfangen werden so werden sie im folgendem JSON Format üb
 
 
 ### Fehlerhafte Daten / Empfang
-Sollte Beim empfangen ein Fehler festgestellt werden so wird eine Fehler Botschaft übertragen:
+Sollte Beim Empfangen ein Fehler festgestellt werden, so wird eine Fehlerbotschaft übertragen:
 ```
 ERROR - ModbusRx  ec: <EC> ; cnt: <CNT>
 ```
-Hierbei beschreibt `<CNT>` die Anzahl der empfangenen Bytes und `<EC>` den Fehler Code.
+Hierbei beschreibt `<CNT>` die Anzahl der empfangenen Bytes und `<EC>` den Fehler code.
 
 Derzeit [(TasmotaModbus-1.2.0)](https://github.com/MaxTrautwein/Tasmota/blob/modbus_bridge_b/lib/lib_basic/TasmotaModbus-1.2.0/src/TasmotaModbus.cpp#L98) bestehen die folgenden Fehlercodes:
 - (0)   No error

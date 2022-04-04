@@ -6,7 +6,7 @@
 Für die Kommunikation mit dem Modul wird Modbus-RTU Verwendet.
 
 Für Informationen über die einzelnen Befehle empfehle ich https://www.simplymodbus.ca/FAQ.htm.
-Diese Seite enthält detaillierte Informationen über die einzelnen befehle.
+Diese Seite enthält detaillierte Informationen über die einzelnen Befehle.
 
 ### Konfiguration
 <table>
@@ -28,7 +28,7 @@ Diese Seite enthält detaillierte Informationen über die einzelnen befehle.
   </tr>
 </table>
 
-Für die Aufgeführten Befehle wird angenommen dass das Modul die Adresse `0x01` besitzt.
+Für die Aufgeführten Befehle wird angenommen, dass das Modul die Adresse `0x01` besitzt.
 
 ## Register
 <table>
@@ -98,7 +98,7 @@ Für die Aufgeführten Befehle wird angenommen dass das Modul die Adresse `0x01`
 
 ## Bekannte Befehle für das Modbus Modul
 
-Die hier aufgelisteten befehle sind ohne CRC. Sollten sie diese manuell über ein Terminalprogramm  senden wollen, so müssen sie noch den 16 bit CRC Manuell Berechnen.
+Die hier aufgelisteten Befehle sind ohne CRC. Sollten Sie diese manuell über ein Terminalprogramm  senden wollen, so müssen sie noch den 16 bit CRC manuell berechnen.
 
 ## 0x01 Read Coil Status
 Scheint nicht unterstützt 

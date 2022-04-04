@@ -2,12 +2,12 @@
 
 Die `Setup Config Datei` ist eine `.json` Datei welche die Ein- und Ausgänge in einen Setup (z.b.: IoT Tor , IoT Garden , ...) definiert.
 
-Die Datei muss nur ein mal pro neuem Setup erstellt werden und kann dann immer im gleichen zustand verteilt Werden.
+Die Datei muss nur ein mal pro neuem Setup erstellt werden und kann dann immer im gleichen Zustand verteilt werden.
 
 
-[Dies ist ein beispiel einer solchen Setup Config Datei.](https://github.com/MaxTrautwein/TAR-Weiterentwicklung-IoT-Tor/blob/master/Doc/Configs/Setup/DevSetup.json)
+[Dies ist ein Beispiel einer solchen Setup Config Datei.](https://github.com/MaxTrautwein/TAR-Weiterentwicklung-IoT-Tor/blob/master/Doc/Configs/Setup/DevSetup.json)
 
-_`.json` wurde als dateiformat gewählt da dies für die verwendung mit javascript am geeignetsten ist sowie da `.json` sehr leicht verständlich ist._
+_`.json` wurde als Dateiformat gewählt, da dies für die Verwendung mit javascript am geeignetsten ist sowie da `.json` sehr leicht verständlich ist._
 
 # Verwendungszwecke
 
@@ -17,7 +17,7 @@ _`.json` wurde als dateiformat gewählt da dies für die verwendung mit javascri
 
 # Aufbau
 
-Auf der Obersten Ebene befinden sich 3 Einträge:
+Auf der obersten Ebene befinden sich 3 Einträge:
 
 - Name (Wert: string) _Enthält den Namen des Setups z.b.: IoT Tor_
 - Input (Wert: Array of Object) _Liste aller Eingänge (Sensoren, Taster, ...)_
@@ -105,4 +105,4 @@ Auf der Obersten Ebene befinden sich 3 Einträge:
     <br>Wenn `False` empfangen wird, dann wir `payload_alt` auf der vorgegebenen `Topic` gesendet.
 
 ### Keiner der Interpreter passt ?
-Sollte keiner der hier beschriebenen Interpreter für ihre Anwendung passend sein so können [sie hier eine anfrage für einen zusätzlichen Interpreter  stellen.](https://github.com/MaxTrautwein/TAR-Weiterentwicklung-IoT-Tor/issues/new/choose)
+Sollte keiner der hier beschriebenen Interpreter für ihre Anwendung passend sein, so können [sie hier eine anfrage für einen zusätzlichen Interpreter  stellen.](https://github.com/MaxTrautwein/TAR-Weiterentwicklung-IoT-Tor/issues/new/choose)

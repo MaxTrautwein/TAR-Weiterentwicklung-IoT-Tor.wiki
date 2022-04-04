@@ -1,6 +1,6 @@
-Für die grundlegende Bedinung empfele ich die Offizelle [Youtube playlsit von Node-Red](https://www.youtube.com/watch?v=veiNb6Y0ERg&list=PLyNBB9VCLmo1hyO-4fIZ08gqFcXBkHy-6&index=2). _(das wichtigste findet sich in Video 2 - 9)_
+Für die grundlegende Bedienung empfehle ich die offizelle [Youtube playlsit von Node-Red](https://www.youtube.com/watch?v=veiNb6Y0ERg&list=PLyNBB9VCLmo1hyO-4fIZ08gqFcXBkHy-6&index=2). _(das Wichtigste findet sich in Video 2 - 9)_
 
-Im weiteren gehe ich davon aus dass ihnen die oberen grundlegenden funktionsweisen bereits bekannt sind.
+Im weiteren gehe ich davon aus, dass Ihnen die oberen grundlegenden Funktionsweisen bereits bekannt sind.
 
 # Mehr als nur ein eingangs Port
 
@@ -28,7 +28,7 @@ Beispiel:
       </tbody>
     </table>
 
-Die oben gezeigte Beispiels Nachricht sagt aus dass `Schalter1` Geschlossen wurde.
+Die oben gezeigte Beispiels Nachricht sagt aus dass `Schalter1` geschlossen wurde.
 Zur Verarbeitung mit logischen Verknüpfungen muss diese Nachricht in `True` / `False` Wertigkeiten übersetzt werden.
 
 Dazu können die IO Nodes verwendet werden:
@@ -39,7 +39,7 @@ Die Funktion dieser Nodes basiert auf einer hardware Config Datei.
 Diese sollte ihnen zur Verfügung gestellt werden. 
 <br/> Bsp.: [DevSetup.json](https://github.com/MaxTrautwein/TAR-Weiterentwicklung-IoT-Tor/blob/master/Doc/Configs/Setup/DevSetup.json)
 
-_(Alternative erfahren sie [hier](https://github.com/MaxTrautwein/TAR-Weiterentwicklung-IoT-Tor/wiki/Setup-Hardware-Config-File) wie sie einen solche Datei erstellen können)_
+_(Alternativ erfahren Sie [hier](https://github.com/MaxTrautwein/TAR-Weiterentwicklung-IoT-Tor/wiki/Setup-Hardware-Config-File) wie sie einen solche Datei erstellen können)_
 
 ## Einfügen der Configuration node
 Beim Erstmaligem einfügen von einer IO Node muss eine `hardware-config` erstellt werden.
@@ -58,15 +58,15 @@ Und klicken sie auf den Stift um eine neu hinzuzufügen.
 
 [[/images/editConfigNode.png|Konfig Fenster hardware-config node]]
 
-in das Feld `Config` fügen sie dann den Inhalt der Datei `*.json` ein.
+in das Feld `Config` fügen Sie dann den Inhalt der Datei `*.json` ein.
 Durch den Klick auf hinzufügen ist der Prozess abgeschlossen.
 
-Für alle weiteren fälle können sie nun die Datei aus dem dropdown Menü auswählen.
+Für alle weiteren Fälle können Sie nun die Datei aus dem dropdown Menü auswählen.
 </details>
 
 ## Input Node
 
-Input Nodes Setzen Nachrichten welche über MQTT versendet werden in `True`/`False` zustände um.
+Input Nodes Setzen Nachrichten welche über MQTT versendet werden in `True`/`False` Zustände um.
 
 Der Eingang sollte mit einer `mqtt in` node verbunden werden.
 Dabei soll die node alle Topics empfangen. Um das zu erreichen kann `#` als topic eingetragen werden.
