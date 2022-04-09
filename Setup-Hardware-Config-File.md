@@ -77,6 +77,27 @@ Auf der obersten Ebene befinden sich 3 Einträge:
           <td>Abhängig vom Interpreter</td>
           <td>Übergibt parameter an den Interpreter</td>
         </tr>
+        <tr>
+          <td>crc</td>
+          <td>Abhängig vom Interpreter</td>
+          <td>Zur Prüfung ob die Antwort von der erwarteten Anfrage stammt</td>
+        </tr>
+        <tr>
+          <td>TruePattern</td>
+          <td>Abhängig vom Interpreter</td>
+          <td>Array von Bytes formatiert als Hex. Wenn zutreffend dann wird <code>True</code> übertragen</td>
+        </tr>
+        <tr>
+          <td>FalsePattern</td>
+          <td>Abhängig vom Interpreter</td>
+          <td>Array von Bytes formatiert als Hex. Wenn zutreffend dann wird <code>False</code> übertragen</td>
+        </tr>
+        <tr>
+          <td>PatternPos</td>
+          <td>Abhängig vom Interpreter</td>
+          <td>Beschreibt die Startposition ab welcher der Pattern gelten soll im <code>Data</code> Array der 
+<a href="https://github.com/MaxTrautwein/TAR-Weiterentwicklung-IoT-Tor/wiki/Tasmota-ModbusBridge#rx-antworten-empfangen">Modbus-Bridge rx Nachricht.</a></td>
+        </tr>
       </tbody>
 </table>
 
@@ -92,6 +113,11 @@ Auf der obersten Ebene befinden sich 3 Einträge:
     <br>Die Schalternummer wird über `arg` festgelegt.
     <br>Ebenfalls muss die korrekte `Topic` auf welcher gelauscht wird eingestellt sein.
     <br>Verwendungszweck SwitchMode `1` & `2` (https://tasmota.github.io/docs/Buttons-and-Switches/#switchmode)
+- `ModbusMatchData`
+    <br>Sendet `True` und `False` je nach zutreffen der Muster.
+    <br>Nur Nachrichten bei welchen der `LastRequest` Wert mit dem des `crc` übereinstimmen werden geprüft.
+    <br>Mithilfe der `PatternPos` kann bestimmt werden ab welcher position verglichen werden soll. Dabei steht einen `0` für ab der Ersten stelle im Array.
+    <br>Verwendungszweck Auswerten von Modbus Nachrichten bei welchen anhand ihres Inhalts nicht direkt klar ist was diese bedeuten. (https://github.com/MaxTrautwein/TAR-Weiterentwicklung-IoT-Tor/wiki/Tasmota-ModbusBridge)
 
 ### Ausgänge
 

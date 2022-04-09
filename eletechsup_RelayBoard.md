@@ -356,17 +356,8 @@ Scheint nicht unterstützt
 
 ## 0x10 Schreibe Mehrere
 
-Pending Check
->0X10 function code (only supports 0x0001-0x0008 registers)
-
->Open all：01 10 00 01 00 08 10 01 00 01 00 01 00 01 00 01 00 01 00 01 00 01 00 89 3A
-
->Close Channels1-4：01 10 00 01 00 04 08 02 00 02 00 02 00 02 00 CB 5A
-
->Close Channels 5-8：01 10 00 05 00 04 08 02 00 02 00 02 00 02 00 3A 95
-
-
+Scheint nicht unterstützt
 
 ## Quellen / Weitere Referenzen
 
-https://www.mikrocontroller.net/topic/465944 Enthält einige informationen. Jedoch sind nicht alle punkte funktional auf dem bord welches ich in verwendung habe.
+https://www.mikrocontroller.net/topic/465944 Enthält einige Informationen. Jedoch sind nicht alle Punkte funktional auf dem bord welches ich in verwendung habe.

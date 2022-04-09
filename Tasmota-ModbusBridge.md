@@ -27,13 +27,15 @@ Das Kommando zum konfigurieren lautet `mqttbridgeconf`
 Als parameter wird ein JSON object erwartet.
 - mit `Baud` lässt sich die Gewünschte Baudrate konfigurieren _(Standard ist 9600 `3`)_
 - mit `Config` kann die Konfiguration des Ports festgelegt werden _(Standard ist 8N1 `0`)_
+- mit `Strict` kann der Strict-Response Modus aktiviert und deaktiviert werden. _(Standard ist ein `1`)_
 ```json
 {
     "Baud":3,
-    "Config":0
+    "Config":0,
+    "Strict":1
 }
 ```
-Es Besteht die Möglichkeit entweder beide werte gleichzeitig anzupassen order nur einen davon.
+Es Besteht die Möglichkeit entweder alle werte gleichzeitig anzupassen oder nur teile davon.
 
 ### `Baud` Optionen
 
@@ -52,6 +54,12 @@ Es Besteht die Möglichkeit entweder beide werte gleichzeitig anzupassen order n
 - `3` 8E2
 - `4` 8O1
 - `5` 8O2
+
+### `Strict` Optionen
+
+Der Strict-Response Modus stellt sicher dass erst dann eine neue Nachricht gesendet werden kann, wenn die zuletzt versendete Nachricht beantwortet wurde.
+- `0` Aus
+- `1` Ein
 
 ## Tx Daten Senden
 
@@ -86,20 +94,16 @@ Daraufhin werden diese automatisch über MQTT übermittelt.
 ### Fehlerfreie Daten
 Sollen Daten korrekt Empfangen werden so werden sie im folgendem JSON Format übertragen:
 ```json
-{"Address": "0x<add>","Function": "0x<func>","Status":"<status>","Data": [<arrayOfBytes>]}
+{"Address": "0x<add>","Function": "0x<func>","Status":"<status>","Data": [<arrayOfBytes>],"LastRequest":"0x<crc>"}
 ```
 `<add>` Enthält die Addresses
 <br/>`<func>` Enthält den Funktionscode
-<br/>`<status>` den [EC](https://github.com/MaxTrautwein/TAR-Weiterentwicklung-IoT-Tor/wiki/Tasmota-ModbusBridge#fehlerhafte-daten--empfang)
+<br/>`<status>` den [EC](https://github.com/MaxTrautwein/TAR-Weiterentwicklung-IoT-Tor/wiki/Tasmota-ModbusBridge#fehlercodes)
 <br/>`<arrayOfBytes>` Ist eine Liste aller weiterer empfangener Bytes
+<br/>`<crc>` enthält den CRC der zuletzt versendeten Nachricht
 
 
-### Fehlerhafte Daten / Empfang
-Sollte Beim Empfangen ein Fehler festgestellt werden, so wird eine Fehlerbotschaft übertragen:
-```
-ERROR - ModbusRx  ec: <EC> ; cnt: <CNT>
-```
-Hierbei beschreibt `<CNT>` die Anzahl der empfangenen Bytes und `<EC>` den Fehler code.
+### Fehlercodes
 
 Derzeit [(TasmotaModbus-1.2.0)](https://github.com/MaxTrautwein/Tasmota/blob/modbus_bridge_b/lib/lib_basic/TasmotaModbus-1.2.0/src/TasmotaModbus.cpp#L98) bestehen die folgenden Fehlercodes:
 - (0)   No error

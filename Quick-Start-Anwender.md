@@ -47,14 +47,14 @@ Dazu wird das oben beschriebene `.json` Dokument benötigt.
 
 <details>
 <summary>
-Schritt für Schritt Anleitung hier
+Schritt für Schritt Anleitung hier.
 </summary>
 
 Öffnen sie das Konfigurations Fenster der Input oder Output node
 
 [[/images/addConfigPrompt.png|Konfig Fenster Eingansnode]]
 
-Und klicken sie auf den Stift um eine neu hinzuzufügen.
+Und klicken sie auf das Stift Symbol um eine neue Konfigurationsnode hinzuzufügen.
 
 [[/images/editConfigNode.png|Konfig Fenster hardware-config node]]
 
@@ -67,19 +67,12 @@ Für alle weiteren Fälle können Sie nun die Datei aus dem dropdown Menü ausw�
 ## Input Node
 
 Input Nodes Setzen Nachrichten welche über MQTT versendet werden in `True`/`False` Zustände um.
-
-Der Eingang sollte mit einer `mqtt in` node verbunden werden.
-Dabei soll die node alle Topics empfangen. Um das zu erreichen kann `#` als topic eingetragen werden.
-
-_[Details zu Wildecards können sie in der Spezifikation nachlesen.](https://docs.oasis-open.org/mqtt/mqtt/v5.0/os/mqtt-v5.0-os.html#_Toc3901242)_
-
+Sie werden verwendet um Eingabegeräte wie z.b.: Schalter oder Taster an das System anzubinden
 
 ## Output Node
 
 Output nodes ermöglichen die Umsetzung von `True`/`False`Wertigkeiten auf MQTT Nachrichten.
-
-Hier sollte der Ausgang mit einer `mqtt out` node verbunden sein.
-
+Sie werden verwendet um Verschiedene Ausgaben wie z.b.: Motoren, Relais oder Lampen zu Steuren.
 
 # Erste Schritte & Experimentier Vorlagen
 
