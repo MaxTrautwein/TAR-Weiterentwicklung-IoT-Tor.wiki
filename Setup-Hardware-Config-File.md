@@ -1,6 +1,6 @@
 # Generell
 
-Die `Setup Config Datei` ist eine `.json` Datei welche die Ein- und Ausgänge in einen Setup (z.b.: IoT Tor , IoT Garden , ...) definiert.
+Die `Setup Config Datei` ist eine `.json` Datei, welche die Ein- und Ausgänge in einen Setup (z.b.: IoT Tor , IoT Garden , ...) definiert.
 
 Die Datei muss nur ein mal pro neuem Setup erstellt werden und kann dann immer im gleichen Zustand verteilt werden.
 
@@ -19,7 +19,7 @@ _`.json` wurde als Dateiformat gewählt, da dies für die Verwendung mit javascr
 
 Auf der obersten Ebene befinden sich 3 Einträge:
 
-- Name (Wert: string) _Enthält den Namen des Setups z.b.: IoT Tor_
+- Name (Wert: string) _enthält den Namen des Setups z.b.: IoT Tor_
 - Input (Wert: Array of Object) _Liste aller Eingänge (Sensoren, Taster, ...)_
 - Output (Wert: Array of Object) _Liste aller Ausgänge (LED's, Motoren, ...)_
 
@@ -116,7 +116,7 @@ Auf der obersten Ebene befinden sich 3 Einträge:
 - `ModbusMatchData`
     <br>Sendet `True` und `False` je nach zutreffen der Muster.
     <br>Nur Nachrichten bei welchen der `LastRequest` Wert mit dem des `crc` übereinstimmen werden geprüft.
-    <br>Mithilfe der `PatternPos` kann bestimmt werden ab welcher position verglichen werden soll. Dabei steht einen `0` für ab der Ersten stelle im Array.
+    <br>Mithilfe der `PatternPos` kann bestimmt werden ab welcher Position verglichen werden soll. Dabei steht einen `0` für ab der Ersten stelle im Array.
     <br>Verwendungszweck Auswerten von Modbus Nachrichten bei welchen anhand ihres Inhalts nicht direkt klar ist was diese bedeuten. (https://github.com/MaxTrautwein/TAR-Weiterentwicklung-IoT-Tor/wiki/Tasmota-ModbusBridge)
 
 ### Ausgänge
@@ -131,4 +131,4 @@ Auf der obersten Ebene befinden sich 3 Einträge:
     <br>Wenn `False` empfangen wird, dann wir `payload_alt` auf der vorgegebenen `Topic` gesendet.
 
 ### Keiner der Interpreter passt ?
-Sollte keiner der hier beschriebenen Interpreter für ihre Anwendung passend sein, so können [sie hier eine anfrage für einen zusätzlichen Interpreter  stellen.](https://github.com/MaxTrautwein/TAR-Weiterentwicklung-IoT-Tor/issues/new/choose)
+Sollte keiner der hier beschriebenen Interpreter für ihre Anwendung passend sein, so können [Sie hier eine Anfrage für einen zusätzlichen Interpreter  stellen.](https://github.com/MaxTrautwein/TAR-Weiterentwicklung-IoT-Tor/issues/new/choose)

@@ -4,28 +4,28 @@ Dies ist die Dokumentation der Befehle welche in https://github.com/MaxTrautwein
 
 Vom Hauptmenü des Tasmota Webinterfaces wechseln sie in das `Configuration` Untermenü.
 Je nach ihrer Konfiguration können sie nun unter `Configure Module` oder `Configure Template` die Pins ihres ESP32 Moduls konfigurieren.
-Dort können sie nun die Pins wählen welche sie für die Kommunikation verwenden wollen.
+Dort können sie nun die Pins wählen, welche Sie für die Kommunikation verwenden wollen.
 
-_Zu beachten ist dass keine freie Wahl besteht, mehr Infos unter: https://github.com/MaxTrautwein/TAR-Weiterentwicklung-IoT-Tor/wiki/ESP32-Modbus_
+_Zu beachten ist, dass keine freie Wahl besteht, mehr Informationen unter: https://github.com/MaxTrautwein/TAR-Weiterentwicklung-IoT-Tor/wiki/ESP32-Modbus_
 
 In den Dropdowns können sie so den Tx Pin `Modbus MQTT TX` sowie den Rx Pin `Modbus MQTT RX` festlegen.
 
 [[/images/TasmotaModbusTemplate.png|TasmotaModbusTemplate]]
 
-Nach dem Speichern Steht ihnen die Funktionalität zur Verfügung.
+Nach dem speichern Steht Ihnen die Funktionalität zur Verfügung.
 
 # MQTT Kommunikation
 
-Ist die oben beschribene Konfiguration abgeschlossen so stehen ihnen zwei neue befehle zur Verfügung:
+Ist die oben beschriebene Konfiguration abgeschlossen, so stehen ihnen zwei neue Befehle zur Verfügung:
 - `mqttbridgeconf`→ Zum konfigurieren der Kommunikation
 - `mqttbridge`→ Zum Senden von Daten
 
 ## Konfiguration
 
-Das Kommando zum konfigurieren lautet `mqttbridgeconf`
+Das Kommando zum Konfigurieren lautet `mqttbridgeconf`
 
-Als parameter wird ein JSON object erwartet.
-- mit `Baud` lässt sich die Gewünschte Baudrate konfigurieren _(Standard ist 9600 `3`)_
+Als Parameter wird ein JSON Object erwartet.
+- mit `Baud` lässt sich die gewünschte Baudrate konfigurieren _(Standard ist 9600 `3`)_
 - mit `Config` kann die Konfiguration des Ports festgelegt werden _(Standard ist 8N1 `0`)_
 - mit `Strict` kann der Strict-Response Modus aktiviert und deaktiviert werden. _(Standard ist ein `1`)_
 ```json
@@ -35,7 +35,7 @@ Als parameter wird ein JSON object erwartet.
     "Strict":1
 }
 ```
-Es Besteht die Möglichkeit entweder alle werte gleichzeitig anzupassen oder nur teile davon.
+Es besteht die Möglichkeit entweder alle Werte gleichzeitig anzupassen oder nur Teile davon.
 
 ### `Baud` Optionen
 
@@ -57,13 +57,13 @@ Es Besteht die Möglichkeit entweder alle werte gleichzeitig anzupassen oder nur
 
 ### `Strict` Optionen
 
-Der Strict-Response Modus stellt sicher dass erst dann eine neue Nachricht gesendet werden kann, wenn die zuletzt versendete Nachricht beantwortet wurde.
+Der Strict-Response Modus stellt sicher, dass erst dann eine neue Nachricht gesendet werden kann, wenn die zuletzt versendete Nachricht beantwortet wurde.
 - `0` Aus
 - `1` Ein
 
 ## Tx Daten Senden
 
-Zum senden von Daten kann das Kommando `mqttbridge` verwendet werden.
+Zum Senden von Daten kann das Kommando `mqttbridge` verwendet werden.
 
 Die Daten müssen folgendem Format übertragen werden:
 ```json
@@ -73,9 +73,9 @@ Die Daten müssen folgendem Format übertragen werden:
     "Data":[<arrayOfBytes>]
 }
 ```
-`<add>` Enthält die Addresses
+`<add>` Enthält die Addresse
 <br/>`<func>` Enthält den Funktionscode
-<br/>`<arrayOfBytes>` Ist eine Liste aller weiterer empfangener Bytes
+<br/>`<arrayOfBytes>` Liste aller zu sendenden Daten
 
 
 ### Beispiel
@@ -92,7 +92,7 @@ Die Modbus-Bridge prüft ständig ob Daten über den Modbus empfangen wurden.
 Daraufhin werden diese automatisch über MQTT übermittelt.
 
 ### Fehlerfreie Daten
-Sollen Daten korrekt Empfangen werden so werden sie im folgendem JSON Format übertragen:
+Sollen Daten korrekt empfangen werden so werden sie im folgendem JSON Format übertragen:
 ```json
 {"Address": "0x<add>","Function": "0x<func>","Status":"<status>","Data": [<arrayOfBytes>],"LastRequest":"0x<crc>"}
 ```

@@ -40,6 +40,18 @@ Dort können sie die Konfiguration einfügen. Nach der Bestätigung über `Save`
 {"NAME":"ESP32-DevKit","GPIO":[1,8416,1,8448,1,1,1,1,1,1,1,1,1,1,1,1,0,1,288,1,0,1,1,32,0,0,0,0,160,1,1,1,1,0,0,1],"FLAG":0,"BASE":1}
 ```
 
+```
+//Setup Switch
+SwitchTopic 1
+SwitchMode 2
+SetOption114 1
+
+//Setup Button
+ButtonTopic but
+SetOption73 1
+SetOption1 1
+```
+
 ## IoT Tor Norvi Controller
 
 ### Norvi IIOT-AE01-R

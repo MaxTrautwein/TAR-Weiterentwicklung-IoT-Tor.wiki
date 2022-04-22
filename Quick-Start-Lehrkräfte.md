@@ -1,4 +1,4 @@
-Dieser Quick-Start Guide richtet sich an Lehrkräfte, welche lernen möchten
+Dieser Quick-Start Guide richtet sich an Lehrkräfte, die lernen möchten,
 wie sie ihr Lernsystem einrichten können.
 
 # Ein Lernsystem vorbereiten

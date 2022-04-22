@@ -2,17 +2,17 @@ Für die grundlegende Bedienung empfehle ich die offizelle [Youtube playlsit von
 
 Im weiteren gehe ich davon aus, dass Ihnen die oberen grundlegenden Funktionsweisen bereits bekannt sind.
 
-# Mehr als nur ein eingangs Port
+# Mehr als nur ein Eingangs-Port
 
 [[/images/MultiInputSample.png|beispielbild]]
 
 Die grundlegende Erweiterung dieses Projekts ist die Unterstützung von mehr als nur einem Eingangs Ports in Node-Red.
-Diese Erweiterung öffnet die Tür zur intuitiven Implementierung von grundlegenden Logik Bausteinen.
+Diese Erweiterung öffnet die Tür zur intuitiven Implementierung von grundlegenden Logik-Bausteinen.
 
 # Ein & Ausgänge
 
 Zur Kommunikation zwischen dem Editor und der Hardware wird [MQTT](https://mqtt.org/) verwendet.
-Nachrichten in MQTT werden in _Gruppen_ genannt `Topics` versand. Dabei sind the _Informationen_ genannt `Payload` als text formatiert.
+Nachrichten in MQTT werden in _Gruppen_ genannt `Topics` versand. Dabei sind die _Informationen_, genannt `Payload`, als Text formatiert.
 
 Beispiel:
 <table border="1">
@@ -28,7 +28,7 @@ Beispiel:
       </tbody>
     </table>
 
-Die oben gezeigte Beispiels Nachricht sagt aus dass `Schalter1` geschlossen wurde.
+Die oben gezeigte Beispielnachricht sagt aus, dass `Schalter1` geschlossen wurde.
 Zur Verarbeitung mit logischen Verknüpfungen muss diese Nachricht in `True` / `False` Wertigkeiten übersetzt werden.
 
 Dazu können die IO Nodes verwendet werden:
@@ -42,7 +42,7 @@ Diese sollte ihnen zur Verfügung gestellt werden.
 _(Alternativ erfahren Sie [hier](https://github.com/MaxTrautwein/TAR-Weiterentwicklung-IoT-Tor/wiki/Setup-Hardware-Config-File) wie sie einen solche Datei erstellen können)_
 
 ## Einfügen der Configuration node
-Beim Erstmaligem einfügen von einer IO Node muss eine `hardware-config` erstellt werden.
+Beim erstmaligem Einfügen von einer IO Node muss eine `hardware-config` erstellt werden.
 Dazu wird das oben beschriebene `.json` Dokument benötigt.
 
 <details>
@@ -50,7 +50,7 @@ Dazu wird das oben beschriebene `.json` Dokument benötigt.
 Schritt für Schritt Anleitung hier.
 </summary>
 
-Öffnen sie das Konfigurations Fenster der Input oder Output node
+Öffnen sie das Konfigurationsfenster der Input oder Output node
 
 [[/images/addConfigPrompt.png|Konfig Fenster Eingansnode]]
 
@@ -76,24 +76,24 @@ Sie werden verwendet um Verschiedene Ausgaben wie z.b.: Motoren, Relais oder Lam
 
 # Erste Schritte & Experimentier Vorlagen
 
-Lesen, Sehen und Hören ist gut, aber durch selbst experimentieren lernt man immer noch am meisten.
+Lesen, sehen und hören ist gut, aber durch selbstständiges experimentieren lernt man immer noch am meisten.
 
-### Beispiele Importiren
-Die unten genanten Beispiele können sie ganz einfach in ihr Setup Importiren.
+### Beispiele zum Importieren
+Die unten genannten Beispiele können Sie ganz einfach in ihr Setup importieren.
 
 [[/images/Import_main_ano.png|Import_main]]
 
-1. Hauptmenü in der oberen rechten ecke öffnen
+1. Hauptmenü in der oberen rechten Ecke öffnen
 2. Auf `Import` Klicken
 
 Es öffnet sich der folgende Import Dialog:
 [[/images/Import_view.png|Import_view]]
 
-Nun haben sie Die Wahl zwischen zwei Optionen um die Vorlage zu Importiren.
-- Wenn Sie sich die Vorlage Heruntergeladen haben, so können sie diese über den Knopf `Datei für Import auswählen` auswählen.
-- Alternativ können sie den Inhalt der Vorlage in ihre Zwischenablage Kopieren und un dem rötlich gefärbten Feld in der Mitte einfügen.
+Nun haben Sie die Wahl zwischen zwei Optionen um die Vorlage zu importieren.
+- Wenn Sie sich die Vorlage heruntergeladen haben, so können Sie diese über den Knopf `Datei für Import auswählen` auswählen.
+- Alternativ können Sie den Inhalt der Vorlage in ihre Zwischenablage kopieren und in dem rötlich gefärbten Feld in der Mitte einfügen.
 
-Mit dem Klick auf `Import` in der Rechten unteren Ecke wird das Beispiel ihrem Editor Hinzugefügt
+Mit dem Klick auf `Import` in der rechten unteren Ecke wird das Beispiel ihrem Editor hinzugefügt
 
 ## Editor Nodes Beispiel
 
@@ -114,7 +114,7 @@ https://github.com/MaxTrautwein/TAR-Weiterentwicklung-IoT-Tor/blob/master/Doc/Te
 
 ## MQTT Beispiel
 
-Beispiele zum einstig in MQTT Kommunikation.
+Beispiele zum Einstig in MQTT Kommunikation.
 
 https://github.com/MaxTrautwein/TAR-Weiterentwicklung-IoT-Tor/blob/master/Doc/Templates/MQTT_Intro.json
 

@@ -2,9 +2,9 @@ Welcome to the TAR-Weiterentwicklung-IoT-Tor wiki!
 
 # Ziel des Projects
 
-Ziel ist es Berufsschülern*innen die Möglichkeit zu bieten mit IoT Systemen im vergleich zu klassischen SPS Systemen in Kontakt zu treten.
+Ziel ist es Berufsschülern*innen die Möglichkeit zu bieten mit IoT Systemen im Vergleich zu klassischen SPS Systemen in Kontakt zu treten.
 
-Dabei sind die Kenntnisse der Schüler*innen zu beachten.
+Dabei ist der Kenntnisstand der Schüler*innen zu beachten.
 Der Großteil der Schüler*innen wird keine oder nur sehr geringe Kenntnisse über Programmiersprachen wie JavaScript besitzen.
 Durch das hinzufügen von grundlegenden Logik operations Blöcken wird ein Einstieg ermöglicht.
 
@@ -34,7 +34,7 @@ Node-red wurde erweitert um mehr als nur einen Eingang zu unterstützen.
 [Forked node-red](https://github.com/MaxTrautwein/node-red/tree/Multi_Input_Support)
 
 ### Tasmota
-Tasmota wurde erweitert um es zu ermöglichen beliebige Modbus Nachrichten zu senden.
+Tasmota wurde erweitert sodass beliebige Modbus Nachrichten gesendet werden können.
 [Forked Tasmota](https://github.com/MaxTrautwein/Tasmota/tree/modbus_bridge_b)
 
 ## Weitere Dokumentationen:

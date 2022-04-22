@@ -28,7 +28,7 @@ Diese Seite enthält detaillierte Informationen über die einzelnen Befehle.
   </tr>
 </table>
 
-Für die Aufgeführten Befehle wird angenommen, dass das Modul die Adresse `0x01` besitzt.
+Für die aufgeführten Befehle wird angenommen, dass das Modul die Adresse `0x01` besitzt.
 
 ## Register
 <table>
@@ -112,16 +112,16 @@ Nachricht Aufbau:
 ```
 [1 Byte Adresse] [1 Byte Funktion] [2 Byte Register Start] [2 Byte Register anzahl]
 ```
-`[1 Byte Adresse]` Die adresse des Moduls --> `0x01`
+`[1 Byte Adresse]` Die Adresse des Moduls --> `0x01`
 <br/>`[1 Byte Funktion]` die Funktion --> `0x03`
 <br/>`[2 Byte Register Start]` Das erste Register welches ausgelesen werden soll
-<br/>`[2 Byte Register anzahl]` Die anzahl der zu lesenden register
+<br/>`[2 Byte Register anzahl]` Die Anzahl der zu lesenden Register
 
 Aufbau der Antwort:
 ```
 [1 Byte Adresse] [1 Byte Funktion] [2 Byte Mystery] [2 Byte Register] 
 ```
-`[1 Byte Adresse]` Die adresse des Moduls --> `0x01`
+`[1 Byte Adresse]` Die Adresse des Moduls --> `0x01`
 <br/>`[1 Byte Funktion]` die Funktion --> `0x03`
 <br/>`[2 Byte Mystery]` ??? immer `0x02 0x00`
 <br/>`[2 Byte Register]` ??? --> An: `0x01 0x79` | Aus: `0x00 0xB8`
@@ -138,7 +138,7 @@ Register `0x00 0x81` bis `0x00 0x87`
         <tr>
           <td>Name</td>
           <td>Register Start</td>
-          <td style="height: 20px;">Register anzahl</td>
+          <td style="height: 20px;">Registeranzahl</td>
         </tr>
         <tr>
           <td>I/O Linking</td>
@@ -146,7 +146,7 @@ Register `0x00 0x81` bis `0x00 0x87`
           <td>0x00 0x01</td>
         </tr>
         <tr>
-          <td>Baud Lesem<br>
+          <td>Baud Lesen<br>
           </td>
           <td>0x00 0xFE<br>
           </td>
@@ -181,7 +181,7 @@ Nachricht Aufbau:
 ```
 [1 Byte Adresse] [1 Byte Funktion] [2 Byte Register] [2 Byte Wert]
 ```
-`[1 Byte Adresse]` Die adresse des Moduls --> `0x01`
+`[1 Byte Adresse]` Die Adresse des Moduls --> `0x01`
 <br/>`[1 Byte Funktion]` die Funktion --> `0x06`
 <br/>`[2 Byte Register]` Auswahl des Relais `0x00 0x01` bis `0x00 0x08` für Relais 1 bis Relais 8 
 <br/><br/>
@@ -202,7 +202,7 @@ Nachricht Aufbau:
         <tr>
           <td>Ausschalten</td>
           <td>0x02 0x00</td>
-          <td>Relais Spannungsfrei</td>
+          <td>Relais spannungsfrei</td>
         </tr>
         <tr>
           <td>Toggle</td>
@@ -217,10 +217,10 @@ Nachricht Aufbau:
         <tr>
           <td>Momentary</td>
           <td>0x05 0x00</td>
-          <td>Puls für ~1 sekunde</td>
+          <td>Puls für ~1 Sekunde</td>
         </tr>
         <tr>
-          <td>Puls für n sekunden</td>
+          <td>Puls für n Sekunden</td>
           <td>
             <pre><code>0x06 [1 Byte Sekunden als hex]
     5s  --> 0x06 0x05
@@ -360,4 +360,4 @@ Scheint nicht unterstützt
 
 ## Quellen / Weitere Referenzen
 
-https://www.mikrocontroller.net/topic/465944 Enthält einige Informationen. Jedoch sind nicht alle Punkte funktional auf dem bord welches ich in verwendung habe.
+https://www.mikrocontroller.net/topic/465944 Enthält einige Informationen, jedoch sind nicht alle Punkte funktional auf dem Bord welches ich in verwendet habe.
